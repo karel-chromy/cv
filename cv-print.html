@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Karel Chromý, CV</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:15mm 16mm 15mm}
+*{box-sizing:border-box}
+body{margin:0;font:9.6pt/1.5 "Inter",sans-serif;color:#18181b;-webkit-print-color-adjust:exact}
+.mono{font:7.6pt/1.4 "Geist Mono",monospace;letter-spacing:.04em;color:#71717a}
+h1{font:600 26pt/1 "Geist",sans-serif;letter-spacing:-.035em;margin:0}
+h2{font:500 8pt/1 "Geist Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:#71717a;margin:0 0 3mm;padding-top:2.5mm;border-top:.6pt solid #d4d4d8}
+h3{font:500 11pt/1.25 "Geist",sans-serif;letter-spacing:-.01em;margin:0}
+header{display:grid;grid-template-columns:1fr auto;gap:8mm;align-items:end;padding-bottom:5mm;border-bottom:1.2pt solid #18181b;margin-bottom:5mm}
+.statement{font:400 13pt/1.2 "Geist",sans-serif;color:#52525b;margin:2mm 0 0;letter-spacing:-.02em}
+.contact{text-align:right}
+.contact div{margin-top:1mm}
+.summary{font-size:10.4pt;line-height:1.55;margin:0 0 5mm;max-width:165mm}
+section{margin-bottom:5mm}
+.role{display:grid;grid-template-columns:36mm 1fr;gap:6mm;margin-bottom:3.6mm;break-inside:avoid}
+.role .org{color:#52525b;margin-top:1mm;font-size:8.6pt;line-height:1.35}
+.role p{margin:1mm 0 0}
+.role ul{margin:1.5mm 0 0;padding-left:4mm}
+.role li{margin:.6mm 0;color:#3f3f46}
+.case{display:grid;grid-template-columns:36mm 1fr;gap:6mm;margin-bottom:3mm;break-inside:avoid}
+.case p{margin:0;color:#3f3f46}
+.case b{font-weight:500;color:#18181b}
+.exp{display:grid;grid-template-columns:36mm 1fr;gap:6mm;margin-bottom:1.4mm}
+.exp span:last-child{color:#3f3f46}
+.edu{display:grid;grid-template-columns:36mm 1fr;gap:6mm;margin-bottom:1.6mm}
+</style>
+</head>
+<body>
+<header>
+  <div><div class="mono" id="pos"></div><h1 id="nm" style="margin-top:2mm"></h1><p class="statement" id="st"></p></div>
+  <div class="contact mono"><div id="em"></div><div id="loc"></div><div>karel-chromy.github.io/cv</div></div>
+</header>
+<p class="summary" id="sum"></p>
+<section><h2>Experience</h2><div id="roles"></div></section>
+<section><h2>Selected impact</h2><div id="cases"></div></section>
+<section><h2>Expertise</h2><div id="exp"></div></section>
+<section><h2>Education</h2><div id="edu"></div></section>
+<script src="assets/profile.js"></script>
+<script>
+const D=PROFILE,e=s=>String(s).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c])),$=i=>document.getElementById(i);
+$("pos").textContent=D.positioning;$("nm").textContent=D.name;$("st").textContent=D.statement;$("em").textContent=D.email;$("loc").textContent=D.location;$("sum").textContent=D.summary;
+$("roles").innerHTML=D.roles.map(r=>`<div class="role"><div><div class="mono">${e(r.period)}</div><div class="org">${e(r.org)}</div></div><div><h3>${e(r.title)}</h3><p>${e(r.scope)}</p>${r.points?`<ul>${r.points.map(p=>`<li>${e(p)}</li>`).join("")}</ul>`:""}</div></div>`).join("");
+$("cases").innerHTML=D.cases.filter(c=>!/^Ongoing/.test(c.outcome)).map(c=>`<div class="case"><div class="mono">${e(c.tag)}</div><div><h3>${e(c.title)}</h3><p>${e(c.contribution)} <b>${e(c.outcome)}</b></p></div></div>`).join("");
+$("exp").innerHTML=D.expertise.map(x=>`<div class="exp"><span class="mono">${e(x.area)}</span><span>${x.items.map(e).join(", ")}</span></div>`).join("");
+$("edu").innerHTML=D.education.map(x=>`<div class="edu"><span class="mono">${e(x.years)}</span><span><b style="font-weight:500">${e(x.school)}</b>, ${e(x.detail)}</span></div>`).join("")+`<div class="edu"><span class="mono">Languages</span><span>${e(D.languages)}</span></div>`;
+</script>
+</body>
+</html>
