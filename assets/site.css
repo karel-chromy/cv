@@ -34,7 +34,7 @@ a:hover{color:var(--accent)}
 .nav .cv:hover{border-color:var(--text-2)}
 
 /* ---------- hero ---------- */
-.hero{position:relative;min-height:max(760px,100svh);overflow:hidden;border-bottom:1px solid var(--line)}
+.hero{position:relative;min-height:max(760px,100svh);overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(55% 65% at 80% 38%,#1c1e24 0,rgba(16,17,20,0) 70%)}
 .hero .container{position:relative;height:100%;min-height:inherit;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);align-items:end}
 .hero-copy{grid-column:1 / span 7;position:relative;z-index:2;padding:180px 0 var(--s6)}
 .role-line{display:flex;align-items:center;gap:14px;margin:0 0 var(--s4)}
