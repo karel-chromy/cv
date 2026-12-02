@@ -3,354 +3,360 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Karel Chromý — Data Architect & Delivery Lead</title>
-<meta name="description" content="Interactive CV of Karel Chromý — data architecture, analytics engineering and delivery leadership. 17 years in data, 40+ projects.">
+<title>Karel Chromý, data architect and delivery lead</title>
+<meta name="description" content="Interactive CV of Karel Chromý: 17 years in data, from FMCG market research and telco analytics to enterprise data platforms.">
+<meta property="og:title" content="Karel Chromý, data architect and delivery lead">
+<meta property="og:image" content="https://karel-chromy.github.io/cv/photo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#f6f5f1;--panel:#ffffff;--ink:#16181d;--muted:#5d6470;--line:#e3e1da;
-  --accent:#0f766e;--accent-soft:#d8efec;--chip:#efede7;
-  --c1:#0f766e;--c2:#d97706;--c3:#2563eb;--c4:#be185d;--c5:#7c3aed;--c6:#65a30d;--c7:#94a3b8;--c8:#0891b2;
-  --radius:14px;
-}
-@media (prefers-color-scheme:dark){
-  :root{--bg:#111316;--panel:#1a1d22;--ink:#eceae4;--muted:#9aa1ac;--line:#2b2f36;--accent:#2dd4bf;--accent-soft:#123a36;--chip:#23272e;
-  --c1:#2dd4bf;--c2:#fbbf24;--c3:#60a5fa;--c4:#f472b6;--c5:#a78bfa;--c6:#a3e635;--c7:#64748b;--c8:#22d3ee;}
+  --paper:#edf0f4;--surface:#ffffff;--ink:#18202e;--slate:#5b6576;--rule:#d5dbe4;
+  --blue:#2b3fcf;--ochre:#b8862b;
+  --fmcg:#b8862b;--telco:#2b3fcf;--ecom:#a8326e;--pharma:#0e7c6b;--tech:#6b5bd6;--public:#6a8f2e;--lead:#8792a6;
+  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --body:"Public Sans",ui-sans-serif,system-ui,sans-serif;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
-a{color:var(--accent)}
-.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
-nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;gap:22px;align-items:center;height:54px;overflow-x:auto}
-nav b{margin-right:auto;white-space:nowrap}
-nav a{color:var(--muted);text-decoration:none;font-size:14px;white-space:nowrap}
-nav a:hover{color:var(--ink)}
-header{padding:64px 0 36px}
-.eyebrow{font:600 12px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
-h1{font-size:clamp(38px,6vw,64px);line-height:1.02;margin:14px 0 14px;letter-spacing:-.02em}
-.lead{font-size:clamp(17px,2vw,20px);color:var(--muted);max-width:760px}
-.links{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:9px 15px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);text-decoration:none;font-size:14px}
-.btn:hover{border-color:var(--accent)}
-.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
-.kpi{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px 18px 16px}
-.kpi .v{font-size:32px;font-weight:700;letter-spacing:-.02em}
-.kpi .l{color:var(--muted);font-size:13px}
-section{padding:46px 0}
-h2{font-size:28px;margin:0 0 6px;letter-spacing:-.01em}
-.sub{color:var(--muted);margin:0 0 24px;max-width:760px}
-.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
-/* filters */
-.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
-.filters .lbl{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-right:4px;min-width:64px}
-.chip{border:1px solid var(--line);background:var(--chip);color:var(--ink);padding:6px 12px;border-radius:999px;font-size:13px;cursor:pointer}
-.chip[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
-@media (prefers-color-scheme:dark){.chip[aria-pressed=true]{color:#06201d}}
-.search{flex:1;min-width:200px;max-width:320px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-size:14px}
-.count{color:var(--muted);font-size:13px;margin:14px 0 10px}
-/* projects */
-.projects{display:grid;gap:12px}
-.proj{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:border-color .15s}
-.proj:hover{border-color:color-mix(in srgb,var(--accent) 50%,var(--line))}
-.proj>button{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:6px 1fr auto;gap:0 18px;cursor:pointer;padding:18px 20px 18px 0}
-.proj>button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
-.bar{border-radius:0 4px 4px 0}
-.ph{display:flex;flex-direction:column;gap:4px;min-width:0}
-.pclient{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-.ptitle{font-size:18px;font-weight:650;line-height:1.3}
-.psum{color:var(--muted);font-size:14.5px}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
-.tag{font:12px/1 ui-monospace,SFMono-Regular,Menlo,monospace;padding:5px 8px;border-radius:6px;background:var(--chip);color:var(--muted)}
-.pmeta{text-align:right;white-space:nowrap;font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:4px;align-items:flex-end}
-.pmeta .yrs{font-weight:600;color:var(--ink);font-size:14px}
-.hrs{font:600 13px ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--accent)}
-.chev{transition:transform .2s;font-size:14px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--body);font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+h2{font:600 clamp(28px,3.4vw,40px)/1.1 var(--display);letter-spacing:-.015em;margin:0 0 10px}
+.intro{color:var(--slate);max-width:62ch;margin:0 0 30px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(260px,380px) 1fr;gap:56px;align-items:end;padding-block:56px 40px}
+.photo{position:relative}
+.photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;position:relative;z-index:1}
+.photo::before{content:"";position:absolute;inset:18px -18px -18px 18px;background:var(--ochre);border-radius:6px;opacity:.9}
+h1{font:800 clamp(56px,9vw,124px)/.88 var(--display);letter-spacing:-.035em;margin:0 0 26px;font-variation-settings:"opsz" 96}
+h1 span{display:block}
+.role{font:600 clamp(19px,2vw,24px)/1.3 var(--display);margin:0 0 14px;max-width:30ch}
+.hero p.about{color:var(--slate);max-width:58ch;margin:0 0 26px}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+.btn{font:600 15px/1 var(--body);padding:12px 18px;border-radius:999px;border:1.5px solid var(--ink);color:var(--ink);background:transparent;text-decoration:none;cursor:pointer}
+.btn.primary{background:var(--ink);color:var(--paper)}
+.btn:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+
+/* career strip */
+.career{padding-block:48px 20px}
+.strip{background:var(--surface);border-radius:10px;padding:26px 26px 18px;position:relative}
+#chart{width:100%;min-width:0}
+#chart svg{display:block;overflow:visible;max-width:100%}
+#chart text{font:12px var(--body);fill:var(--slate)}
+#chart .emp text{font:600 12.5px var(--body);fill:#fff}
+#chart rect.s{cursor:pointer;transition:opacity .15s}
+#chart.dim rect.s{opacity:.25}
+#chart.dim rect.s.on{opacity:1}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:#fff;padding:10px 12px;border-radius:8px;font-size:13px;line-height:1.5;opacity:0;transition:opacity .12s;z-index:3;min-width:190px}
+.tip b{font-family:var(--display);font-size:15px}
+.tip i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px}
+.tip div{display:flex;justify-content:space-between;gap:14px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:16px}.legend button{all:unset;cursor:pointer;font-size:14px;display:flex;align-items:center;gap:7px;padding:2px 0}.legend button:hover{color:var(--blue)}.legend i{width:11px;height:11px;border-radius:3px}
+.foot{font-size:13px;color:var(--slate);margin:14px 0 0;max-width:90ch}
+
+/* areas */
+.areas{padding-block:56px 30px}
+.area{border-top:1.5px solid var(--ink)}
+.area:last-child{border-bottom:1.5px solid var(--ink)}
+.area>button{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:grid;grid-template-columns:18px minmax(0,1fr) 120px 110px 200px 28px;gap:20px;align-items:center;padding:22px 6px}
+.area>button:hover .aname{color:var(--blue)}
+.sw{width:18px;height:18px;border-radius:4px}
+.aname{font:600 clamp(21px,2.4vw,28px)/1.15 var(--display);letter-spacing:-.01em;transition:color .15s}
+.aname small{display:block;font:400 14.5px/1.4 var(--body);color:var(--slate);letter-spacing:0;margin-top:3px}
+.acol{font-size:14.5px;color:var(--slate)}
+.acol strong{display:block;color:var(--ink);font-weight:600;font-size:16px}
+.acol .hbar{margin-top:6px}
+.hbar{height:8px;background:var(--rule);border-radius:99px;overflow:hidden}
+.hbar i{display:block;height:100%;border-radius:99px}
+.plus{font:400 28px/1 var(--display);text-align:center;transition:transform .25s}
+.area.open .plus{transform:rotate(45deg)}
+.plist{display:none;padding:0 0 26px 38px}
+.area.open .plist{display:block}
+
+/* projects inside an area */
+.proj{border-top:1px solid var(--rule)}
+.proj>button{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) 150px 92px 20px;gap:18px;align-items:baseline;padding:15px 4px}
+.proj>button:hover .pt{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px}
+.pt{font-weight:600;font-size:17px}
+.pc .m{display:none}
+@media (max-width:900px){.pc .m{display:inline}}
+.pc{display:block;font-size:14.5px;color:var(--slate);font-weight:400;margin-top:2px}
+.py,.ph{font-size:14.5px;color:var(--slate)}
+.ph{text-align:right;color:var(--ink);font-weight:500}
+.chev{font-size:13px;color:var(--slate);transition:transform .2s;justify-self:end}
 .proj.open .chev{transform:rotate(90deg)}
-.pd{display:none;padding:0 24px 22px 24px;border-top:1px dashed var(--line);margin-left:6px}
+.pd{display:none;padding:2px 4px 22px;max-width:76ch}
 .proj.open .pd{display:block}
-.pd .role{margin:16px 0 8px;font-size:14px}
-.pd .role b{color:var(--accent)}
-.pd p{margin:8px 0}
-.pd ul{margin:8px 0 0;padding-left:20px}
-.pd li{margin:4px 0}
-.empty{padding:30px;text-align:center;color:var(--muted)}
-/* chart */
-.chart-wrap{position:relative}
-svg text{fill:var(--muted);font-size:12px}
-.legend{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:14px;font-size:13px}
-.legend button{all:unset;cursor:pointer;display:flex;gap:7px;align-items:center;color:var(--ink);padding:3px 6px;border-radius:6px}
-.legend button:hover{background:var(--chip)}
-.legend i{width:11px;height:11px;border-radius:3px;display:inline-block}
-.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);padding:8px 11px;border-radius:8px;font-size:12.5px;line-height:1.45;opacity:0;transition:opacity .1s;white-space:nowrap;z-index:2}
-.note{font-size:12.5px;color:var(--muted);margin-top:12px}
-/* timeline */
-.tl{display:grid;grid-template-columns:200px 1fr;gap:10px 18px;align-items:center}
-.tl .who{font-size:14px;font-weight:600;line-height:1.25}
-.tl .who small{display:block;font-weight:400;color:var(--muted);font-size:12.5px}
-.track{position:relative;height:30px;background:var(--chip);border-radius:8px}
-.seg{position:absolute;top:0;bottom:0;border-radius:8px;display:flex;align-items:center;padding:0 10px;font-size:12px;color:#fff;font-weight:600;white-space:nowrap;overflow:hidden}
-.axis{position:relative;height:20px;grid-column:2}
-.axis span{position:absolute;font-size:11.5px;color:var(--muted);transform:translateX(-50%)}
+.pd .r{font-size:15px;margin:0 0 10px}
+.pd .r b{font-weight:600}
+.pd p{margin:0 0 10px}
+.pd ul{margin:0 0 12px;padding-left:20px}
+.pd li{margin:5px 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.tag{font-size:13px;padding:4px 10px;border-radius:99px;background:var(--surface);border:1px solid var(--rule)}
+
 /* skills */
-.two{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}
-.skill{display:grid;grid-template-columns:150px 1fr 26px;gap:12px;align-items:center;margin:9px 0;font-size:14px}
-.sbar{height:8px;border-radius:99px;background:var(--chip);overflow:hidden}
-.sbar i{display:block;height:100%;background:var(--accent);border-radius:99px}
-.skill span:last-child{font:12px ui-monospace,monospace;color:var(--muted);text-align:right}
-.edu div{padding:12px 0;border-bottom:1px solid var(--line)}
-.edu div:last-child{border:0}
-.edu b{display:block}
-.edu small{color:var(--muted)}
-footer{padding:40px 0 60px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);margin-top:20px}
-@media (max-width:760px){
-  .kpis{grid-template-columns:repeat(2,1fr)}
-  .proj>button{grid-template-columns:6px 1fr;}
-  .pmeta{grid-column:2;align-items:flex-start;text-align:left;flex-direction:row;gap:12px;margin-top:8px}
-  .tl{grid-template-columns:1fr}.axis{grid-column:1}
-  .two{grid-template-columns:1fr}
-  .skill{grid-template-columns:120px 1fr 22px}
+.bottom{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;padding-block:56px}
+.sk{display:grid;grid-template-columns:repeat(2,1fr);gap:4px 36px}
+.skill{display:grid;grid-template-columns:1fr 110px;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--rule);font-size:15.5px}
+.dots{display:flex;gap:3px}
+.dots i{flex:1;height:8px;border-radius:2px;background:var(--rule)}
+.dots i.f{background:var(--ink)}
+.edu dl{margin:0}
+.edu dt{font:600 18px/1.3 var(--display);margin-top:18px}
+.edu dt:first-child{margin-top:0}
+.edu dd{margin:4px 0 0;color:var(--slate);font-size:15.5px}
+footer{padding-block:28px 60px;color:var(--slate);font-size:14px;border-top:1px solid var(--rule)}
+
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;gap:34px;padding-top:32px}
+  .photo{max-width:240px}
+  .wrap{padding-inline:20px}
+  .strip{padding:18px 12px 12px}
+  .area>button{grid-template-columns:16px minmax(0,1fr) 28px;gap:14px}
+  .area>button .acol,.area>button .hbar{display:none}
+  .plist{padding-left:0}
+  .proj>button{grid-template-columns:minmax(0,1fr) 20px}
+  .py,.ph{display:none}
+  .bottom{grid-template-columns:1fr}
+  .sk{grid-template-columns:1fr}
 }
-@media print{nav,.filters,.legend{display:none}.pd{display:block!important}body{background:#fff}}
+@media print{
+  body{background:#fff;font-size:12.5px}.actions,.tip{display:none}
+  .plist,.pd{display:block!important}.strip{padding:0}.photo::before{display:none}
+  .area,.proj{break-inside:avoid}
+}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b>Karel Chromý</b><a href="#projects">Projects</a><a href="#time">Where my time went</a><a href="#career">Career</a><a href="#skills">Skills</a></div></nav>
 
-<header class="wrap">
-  <div class="eyebrow">Data Architect · Analytics Engineer · Delivery Lead</div>
-  <h1>Karel Chromý</h1>
-  <p class="lead">I turn messy business data into models people trust. 17 years in data, from FMCG market research and telco analytics to enterprise data platforms in pharma, e-commerce and retail. Most recently CTO and Head of Delivery at Joyful Craftsmen / Revolt BI.</p>
-  <div class="links">
-    <a class="btn" href="https://github.com/karel-chromy" target="_blank" rel="noopener">GitHub ↗</a>
-    <a class="btn" href="#projects">Browse projects ↓</a>
-  </div>
-  <div class="kpis">
-    <div class="kpi"><div class="v">17</div><div class="l">years working with data</div></div>
-    <div class="kpi"><div class="v" id="k-proj">40+</div><div class="l">client projects delivered</div></div>
-    <div class="kpi"><div class="v">30+</div><div class="l">clients across 6 industries</div></div>
-    <div class="kpi"><div class="v" id="k-hrs">23k</div><div class="l">hours tracked since 2018</div></div>
+<header class="wrap hero">
+  <div class="photo"><img src="photo.jpg" alt="Portrait of Karel Chromý" width="720" height="900"></div>
+  <div>
+    <h1><span>Karel</span><span>Chromý</span></h1>
+    <p class="role">Data architect, analytics engineer and delivery lead</p>
+    <p class="about" id="about">I turn messy business data into models people trust. Over 17 years I have moved from FMCG market research and telco analytics to enterprise data platforms, and most recently I was CTO and Head of Delivery at Joyful Craftsmen / Revolt BI.</p>
+    <div class="actions">
+      <a class="btn primary" href="#areas">See my projects</a>
+      <a class="btn" href="https://github.com/karel-chromy" target="_blank" rel="noopener">GitHub</a>
+      <button class="btn" onclick="print()">Save as PDF</button>
+    </div>
   </div>
 </header>
 
-<section id="projects" class="wrap">
-  <h2>Projects</h2>
-  <p class="sub">What I actually built, and how. Filter by industry or technology, or search. Click a project to see the details. Hours are my own tracked time.</p>
-  <div class="filters" id="f-sector"><span class="lbl">Industry</span></div>
-  <div class="filters" id="f-tech"><span class="lbl">Tech</span></div>
-  <div class="filters"><span class="lbl">Search</span><input class="search" id="q" type="search" placeholder="e.g. dbt, Tableau, SAP, MSD…"></div>
-  <div class="count" id="count"></div>
-  <div class="projects" id="list"></div>
+<section class="wrap career" aria-labelledby="h-career">
+  <h2 id="h-career">17 years, hour by hour</h2>
+  <p class="intro">Every bar is one year of my work, split by industry. Hover to see the mix, click a colour to open that area's projects.</p>
+  <div class="strip"><div id="chart"></div><div class="legend" id="legend"></div><div class="tip" id="tip" role="status"></div></div>
+  <p class="foot">Hours for 2009–2018 are estimated from my weighted project records. From July 2018 they come from time-tracking exports (Harvest, Teamwork, Productive). Records for June to September 2023 are missing, and 2026 runs to November.</p>
 </section>
 
-<section id="time" class="wrap">
-  <h2>Where my time went</h2>
-  <p class="sub">My tracked hours per year by client since I moved into consulting in 2018. Hover a bar for details; click a client in the legend to filter the project list.</p>
-  <div class="panel chart-wrap"><div id="chart"></div><div class="tip" id="tip"></div><div class="legend" id="legend"></div>
-  <div class="note">Sources: Harvest/Teamwork exports (07/2018 – 05/2023) and Productive (10/2023 – 11/2026). No records for 06–09/2023. "Internal" covers team leadership, delivery management, hiring, education and pre-sales.</div></div>
+<section class="wrap areas" id="areas" aria-labelledby="h-areas">
+  <h2 id="h-areas">Projects by area</h2>
+  <p class="intro">Open an area to see every project I worked on in it, then open a project for my role and what I built.</p>
+  <div id="arealist"></div>
 </section>
 
-<section id="career" class="wrap">
-  <h2>Career</h2>
-  <p class="sub">From hands-on analyst to data architect and delivery leader.</p>
-  <div class="panel"><div class="tl" id="tl"></div></div>
-</section>
-
-<section id="skills" class="wrap">
-  <h2>Skills & education</h2>
-  <p class="sub">Self-assessed, on a scale of 1–10.</p>
-  <div class="two">
-    <div class="panel" id="skilllist"></div>
-    <div class="panel edu">
-      <div><b>Czech Technical University in Prague</b><small>Faculty of Nuclear Sciences and Physical Engineering · Mathematical modelling, Software Engineering in Economy · 2005 – 2009</small></div>
-      <div><b>University of South Bohemia in České Budějovice</b><small>Faculty of Economics · Mathematical modelling in Economy · 2007 – 2010</small></div>
-      <div><b>Certifications & learning</b><small>Tableau certification · Claude certification (2026) · regular speaker at internal knowledge-sharing sessions and Snowflake meetups</small></div>
-      <div><b>Languages</b><small>Czech (native) · English (professional)</small></div>
-    </div>
+<section class="wrap bottom" aria-label="Skills and education">
+  <div>
+    <h2>Skills</h2>
+    <p class="intro">My own rating, out of ten.</p>
+    <div class="sk" id="skills"></div>
+  </div>
+  <div class="edu">
+    <h2>Education</h2>
+    <p class="intro">Mathematics first, then economics.</p>
+    <dl>
+      <dt>Czech Technical University in Prague</dt>
+      <dd>Faculty of Nuclear Sciences and Physical Engineering, mathematical modelling and software engineering in economics, 2005–2009</dd>
+      <dt>University of South Bohemia in České Budějovice</dt>
+      <dd>Faculty of Economics, mathematical modelling in economics, 2007–2010</dd>
+      <dt>Certifications</dt>
+      <dd>Tableau, Claude (2026)</dd>
+      <dt>Languages</dt>
+      <dd>Czech (native), English (professional)</dd>
+    </dl>
   </div>
 </section>
 
-<footer class="wrap">Karel Chromý · Built from my own time-tracking data · Last updated December 2026</footer>
+<footer class="wrap">Karel Chromý. Built from my own time-tracking data, last updated December 2026.</footer>
 
 <script>
-const COLORS={"MSD":"var(--c1)","Mall / Allegro":"var(--c2)","Košík.cz":"var(--c6)","Letgo":"var(--c4)","IDC":"var(--c3)","BTL Medical":"var(--c5)","Other clients":"var(--c8)","Internal (Revolt BI / JC)":"var(--c7)"};
-const SECTOR_COLORS={"Pharma":"var(--c1)","E-commerce & retail":"var(--c2)","Telco":"var(--c3)","FMCG":"var(--c4)","Technology & services":"var(--c5)","Consulting & leadership":"var(--c7)","Public sector":"var(--c6)"};
+const AREAS=[
+ {id:"pharma",name:"Pharma and healthcare",sub:"Enterprise data platforms, data modelling, dbt"},
+ {id:"ecom",name:"E-commerce and retail",sub:"BI pipelines, warehouse and call center reporting, migrations"},
+ {id:"fmcg",name:"FMCG and market research",sub:"Retail monitoring, pricing and out-of-stock analyses"},
+ {id:"telco",name:"Telecommunications",sub:"KPIs, transformation programmes, analytics for every department"},
+ {id:"lead",name:"Leadership and delivery",sub:"Team leadership, delivery management, CTO"},
+ {id:"tech",name:"Technology and services",sub:"Data warehouses, proofs of concept, architecture advice"},
+ {id:"public",name:"Public sector",sub:"Pro bono analytics"}
+];
+const EMP=[[2009,2015,"PPM Factum"],[2015,2018.5,"O2 Czech Republic"],[2018.5,2023.75,"Revolt BI"],[2023.75,2027,"Joyful Craftsmen"]];
+const HRS={"2009":{"fmcg":1068},"2010":{"fmcg":1762},"2011":{"fmcg":2240},"2012":{"fmcg":2600},"2013":{"fmcg":2391},"2014":{"fmcg":2089},"2015":{"telco":2044},"2016":{"telco":1885},"2017":{"telco":2082},"2018":{"ecom":907,"lead":256,"tech":4,"telco":973},"2019":{"ecom":1502,"lead":720,"pharma":532,"public":60,"tech":3},"2020":{"ecom":121,"lead":369,"pharma":1480,"tech":8},"2021":{"ecom":30,"lead":415,"pharma":2744,"tech":26},"2022":{"ecom":21,"lead":683,"pharma":2614},"2023":{"pharma":1240,"ecom":42,"lead":624},"2024":{"pharma":2531,"lead":580,"tech":125,"ecom":64},"2025":{"pharma":2384,"lead":540,"tech":292,"ecom":173},"2026":{"pharma":98,"lead":2027,"tech":75,"ecom":97,"telco":18}};
 
+const PPM="Client service analyst and project manager at PPM Factum";
+const O2="Business analyst at O2 Czech Republic";
 const P=[
-{id:"mrl",client:"MSD",group:"MSD",sector:"Pharma",title:"MRL data platform on dbt",y0:2023,y1:2026,hours:5100,role:"Lead analytics engineer & solution architect",
- tech:["dbt","SQL","Data modelling","CI/CD","Git"],
- sum:"Multi-year build and run of data products for MSD's MRL domain (Quality, Operational & Compliance), on dbt.",
- det:"My longest engagement. I combined hands-on modelling with a dedicated architecture role and oversaw a rotating squad of 10+ Joyful Craftsmen / Revolt BI engineers and analysts working on the platform.",
- pts:["Designed the data models and dbt development standards used across the team","Architecture reviews and technical decisions (separate architecture budget from 2025)","Onboarding and mentoring of engineers joining the project; coordination of parallel workstreams","Day-to-day communication with stakeholders on the client side"]},
-{id:"ct",client:"MSD",group:"MSD",sector:"Pharma",title:"Control Tower: enterprise data modelling in WhereScape",y0:2022,y1:2023,hours:960,role:"Data modeler",
- tech:["WhereScape","Data modelling","SQL"],
- sum:"Data modeler for an enterprise WhereScape solution.",
- det:"I analysed business needs and implemented them in a robust enterprise data environment.",
- pts:["Defined the modelling approach, mapping and testing","Access management, scheduling and orchestration","Planning and release process, revision and templating"]},
-{id:"fortify",client:"MSD",group:"MSD",sector:"Pharma",title:"Fortify: COVID-19 incidence & prevalence data product",y0:2020,y1:2023,hours:2250,role:"Data modeler / data engineer",
- tech:["AWS S3","AWS Glue","DynamoDB","dbt","Airflow","SQL","Data quality"],
- sum:"Data models and pipelines behind a custom COVID-19 application, later migrated from AWS Glue to dbt + Airflow.",
- det:"I built data models for the ingested COVID-19 sources, set up AWS pipelines (S3, DynamoDB, Glue) with SQL transformations, and defined the final data product. In the second phase I helped migrate the whole solution to dbt and Airflow and wrote the team's dbt playbook.",
- pts:["Data product definition: increments, historisation, orchestration, privileges, naming conventions","Standardisation: master data, transformation patterns, templates and functions, reusable libraries, lineage, metadata","Data quality framework: technical and business tests, frequency, warning and critical alerts, anomaly annotation","dbt playbook: no DDL, automated testing, monitoring and notifications, snapshots, Jinja and dbt docs, seeds, macros, query parallelisation, versioning"]},
-{id:"ldash",client:"MSD",group:"MSD",sector:"Pharma",title:"LDASH: worldwide labeling dashboard",y0:2020,y1:2022,hours:4150,role:"Data modeler / BI developer",
- tech:["Data modelling","SQL","BI reporting","CI/CD","Data validation"],
- sum:"An end-to-end data product and BI reports giving near-real-time visibility into MSD's global labeling process.",
- det:"The solution brings labeling datasets together and gives each user persona its own view. It traces the whole labeling process, including artwork and promotional materials.",
- pts:["Better visibility of label extensions, artwork implementation and how label information reaches promotional materials","Supported collaboration across divisions, lower inventory discards and faster responses to health authorities","Defined all data product parameters and set up CI/CD","Coordinated data validation across several teams and reconciled changes in source systems"]},
-{id:"gcs",client:"MSD",group:"MSD",sector:"Pharma",title:"GCS Scheduling & Release Tool: unified drug database",y0:2020,y1:2020,hours:20,role:"Data modeler",
- tech:["Fuzzy matching","Jaro–Winkler","Data modelling","SQL"],
- sum:"Matched several drug databases into one primary database.",
- det:"I analysed and implemented the most reliable way to match records, using weighted key attributes, text functions and Jaro–Winkler distance. I also defined the ingest and transformation processes and designed the layers of the unified model.",pts:[]},
-{id:"gcc",client:"MSD",group:"MSD",sector:"Pharma",title:"GCC Analytics, Insights & Automation",y0:2019,y1:2020,hours:820,role:"Data modeler",
- tech:["Data modelling","SQL","Automation"],
- sum:"My first MSD engagement: data modelling for the GCC analytics, insights and automation programme.",det:"",pts:[]},
-{id:"idc",client:"IDC CEMA",group:"IDC",sector:"Technology & services",title:"Data warehouse development support",y0:2024,y1:2026,hours:460,role:"Data architect / technical lead",
- tech:["Data warehouse","Data modelling","SQL","Architecture"],
- sum:"Long-term support of IDC's data warehouse development.",
- det:"I provided architecture guidance, reviewed the delivery team's work and ran bi-weekly syncs with the client.",pts:[]},
-{id:"btl",client:"BTL Medical Development",group:"BTL Medical",sector:"Technology & services",title:"Data use case development",y0:2023,y1:2024,hours:170,role:"Data consultant",
- tech:["Business analysis","Data modelling"],
- sum:"Identified and developed data use cases for a medical technology manufacturer.",det:"",pts:[]},
-{id:"mallcc",client:"Mall.cz / Allegro",group:"Mall / Allegro",sector:"E-commerce & retail",title:"Call center reporting & BI support",y0:2018,y1:2026,hours:640,role:"BI developer, later support lead",
- tech:["Tableau","Keboola","Daktela","SQL"],
- sum:"Central call center dashboards for the Mall Group e-shops, supported continuously for eight years.",
- det:"I built the central call center reporting in Tableau on Keboola data, including KPIs, operator performance, international call centers and Vivantis. I then supported it through the Allegro acquisition.",
- pts:["Daktela → Keboola extractor and international switchboard reporting","Tableau server administration","Ongoing BI support and change requests (2021–2026)"]},
-{id:"malldm",client:"Mall.cz",group:"Mall / Allegro",sector:"E-commerce & retail",title:"Domain model & SAP BW reporting migration",y0:2018,y1:2019,hours:930,role:"Data engineer / BI developer",
- tech:["Keboola","Snowflake","SAP BW","Tableau","Data modelling"],
- sum:"Analysis of existing ETL, design of a new domain model, and migration of SAP BW reporting to Keboola + Tableau.",
- det:"I analysed the state of the ETL and data processes, designed the domain model architecture and implemented it in Keboola. On top of it, I migrated the Finance, Logistics (incl. BNS logistics) and Commercial reporting from SAP BW and Analyzer to Tableau.",pts:[]},
-{id:"mallue",client:"Mall.cz",group:"Mall / Allegro",sector:"E-commerce & retail",title:"Unit economics",y0:2019,y1:2019,hours:50,role:"Data engineer",
- tech:["Keboola","SQL","Tableau"],
- sum:"Unit economics model: Q3 adjustments, critical-path analysis and BI syncs.",det:"",pts:[]},
-{id:"kosik",client:"Košík.cz",group:"Košík.cz",sector:"E-commerce & retail",title:"Warehouse & top-line reporting, SAP migration",y0:2018,y1:2019,hours:630,role:"BI developer / data engineer",
- tech:["Keboola","GoodData","Tableau","SAP","SQL"],
- sum:"Real-time warehouse dashboards, a piece-rate wage model and the move of reporting to SAP-based data.",
- det:"I built operational reporting for the warehouse and logistics teams of an online grocer, and then migrated reporting to the new SAP data.",
- pts:["Real-time KPIs: slot closing, pallet delays, route creation vs. first pick, vehicle returns, multipicking","Piece-rate wage model (úkolová mzda) combining Aktion attendance and shift data","SAP migration of commercial, marketing and warehouse reporting; KPI documentation","Migration to a new Tableau server; Keboola & Tableau trainings for the client team"]},
-{id:"letgo",client:"Letgo",group:"Letgo",sector:"E-commerce & retail",title:"Root cause analysis & analytical support",y0:2018,y1:2019,hours:370,role:"BI developer / project manager",
- tech:["SQL","MicroStrategy","Business analysis"],
- sum:"Root cause analysis followed by monthly analytical support for an online marketplace.",det:"",pts:[]},
-{id:"imagecare",client:"IMAGE CARE",group:"Other clients",sector:"E-commerce & retail",title:"Top-line & logistics dashboards",y0:2019,y1:2020,hours:110,role:"Data engineer / BI developer / PM",
- tech:["Keboola","Tableau"],
- sum:"Top-line and logistics dashboards, including stock turnover analysis for Le Premier.",det:"",pts:[]},
-{id:"zoot",client:"Zoot",group:"Other clients",sector:"E-commerce & retail",title:"Keboola datamart & GoodData reporting",y0:2019,y1:2020,hours:60,role:"Data engineer / PM",
- tech:["Keboola","GoodData"],
- sum:"Migration to a Keboola datamart with GoodData reporting.",det:"",pts:[]},
-{id:"pipelines",client:"Epico · Witty Trade",group:"Other clients",sector:"E-commerce & retail",title:"BI pipelines built from scratch",y0:2020,y1:2022,hours:65,role:"BI developer / project manager",
- tech:["Keboola","Snowflake","Tableau"],
- sum:"End-to-end BI setups for two growing e-commerce companies: current-state analysis, pipeline, reporting and onboarding.",det:"",pts:[]},
-{id:"sharp",client:"Sharp Poland",group:"Other clients",sector:"Technology & services",title:"BI platform proof of concept",y0:2021,y1:2021,hours:26,role:"Data engineer",
- tech:["Keboola","Snowflake","Tableau","SAP"],
- sum:"PoC of a BI stack (Keboola, Snowflake, Tableau) connected to SAP, focused on logistics performance.",det:"",pts:[]},
-{id:"hlidac",client:"Hlídač státu",group:"Other clients",sector:"Public sector",title:"Pro bono: insolvency analysis",y0:2019,y1:2019,hours:60,role:"BI developer / PM",
- tech:["SQL","Tableau"],
- sum:"Pro bono analysis of insolvency data for the Czech public-spending watchdog.",det:"",pts:[]},
-{id:"arch",client:"O2 · Credaris · Plaček · Vilgain · Mall south and others",group:"Other clients",sector:"Technology & services",title:"Architecture, migrations & pre-sales",y0:2025,y1:2026,hours:60,role:"Senior migration architect / solution architect",
- tech:["Snowflake","dbt","Keboola","Architecture"],
- sum:"Short senior engagements: architecture and migration advice, proofs of value and data stack modernisation assessments.",
- det:"",pts:["O2 Czech Republic: senior migration architect for the new data platform (NDP)","Plaček Group: proof of value on ERP and WMS data","Vilgain: Snowflake/dbt migration; Mall south (Mimovrste): Keboola platform migration and PoC","MND, Slevomat: assessments of data stack modernisation"]},
-{id:"lead",client:"Revolt BI / Joyful Craftsmen",group:"Internal (Revolt BI / JC)",sector:"Consulting & leadership",title:"Team leadership, delivery & CTO",y0:2018,y1:2026,hours:6200,role:"Team leader → CTO & Head of Delivery",
- tech:["Delivery management","People development","Hiring","Pre-sales"],
- sum:"Grew from team leader to CTO and Head of Delivery of a data consultancy.",
- det:"Alongside client work I led the delivery organisation: staffing, seniority framework, quality, hiring and education.",
- pts:["People development and team leadership (2018–2023)","Head of Delivery: portfolio, staffing, PMO reporting and the delivery model after the Joyful Craftsmen × Revolt BI merger","Organised company-wide knowledge-sharing sessions and Delivery meetups; Snowflake events","Implemented Productive as the company's PSA tool; Google Cloud partner administration","Pre-sales and technical sales support"]},
-{id:"o2",client:"O2 Czech Republic",group:null,sector:"Telco",title:"Business analyst: quality, transformation & ad-hoc analytics",y0:2015,y1:2018,hours:null,role:"Business analyst (employee)",
- tech:["SQL","Excel","KPI design","Business analysis"],
- sum:"Analytics across the company, a quality dashboard and a large IT simplification programme.",
- det:"",pts:["Quality dashboard: defined KPIs and action steps for improvement and ran the evaluation","Simple Online Company: a large transformation to standardise and simplify almost 500 telco systems","Ad-hoc analyses for many departments: early churn, retention, payments, fix and mobile delivery, call center, hardware, sales code, third parties"]},
-{id:"ppm",client:"PPM Factum",group:null,sector:"FMCG",title:"Market research: retail monitoring for FMCG brands",y0:2009,y1:2014,hours:null,role:"Client service analyst / project manager (employee)",
- tech:["Excel / VBA","Databases","Reporting"],
- sum:"I ran retail monitoring projects end to end for major FMCG brands and retailers.",
- det:"Clients: Nestlé, Kraft Foods, Henkel, Ahold, Red Bull, Omega Pharma, Reckitt Benckiser, dm and Philips. I handled the whole cycle, from project setup and client negotiation through data checks and optimisation to final presentations and recommendations.",
- pts:["Store checks, pricing analyses, out-of-stock monitoring (drugstores, gas stations), mystery shopping, pub & bar audits","KPI tracking for sales representatives (Nestlé)","Data mining for Philips","Automated reporting with macros and advanced pivot tables; led field and data-processing teams"]}
+/* Pharma */
+{a:"pharma",c:"MSD",t:"MRL data platform on dbt",y:[2023,2026],h:5100,r:"Lead analytics engineer and solution architect",k:["dbt","SQL","Data modelling","CI/CD","Git"],
+ d:"Multi-year build and run of data products for MSD's MRL area (quality, operational and compliance). I combined hands-on modelling with a dedicated architecture role and oversaw a rotating team of more than ten engineers and analysts.",
+ p:["Designed the data models and dbt development standards the team works with","Architecture reviews and technical decisions","Onboarded and mentored engineers joining the project, coordinated parallel workstreams","Day-to-day communication with client stakeholders"]},
+{a:"pharma",c:"MSD",t:"Control Tower, enterprise modelling in WhereScape",y:[2022,2023],h:960,r:"Data modeler",k:["WhereScape","Data modelling","SQL"],
+ d:"Data modeler for an enterprise WhereScape solution. I analysed business needs and implemented them in a robust data environment.",
+ p:["Modelling approach, mapping and testing","Access management, scheduling and orchestration","Planning and release process, revisions and templates"]},
+{a:"pharma",c:"MSD",t:"Fortify, COVID-19 incidence and prevalence",y:[2020,2023],h:2250,r:"Data modeler and data engineer",k:["AWS S3","AWS Glue","DynamoDB","dbt","Airflow","Data quality"],
+ d:"Data models and pipelines behind a custom COVID-19 application. I built the models for the ingested sources, set up AWS pipelines with SQL transformations and defined the final data product. Later I helped migrate the solution to dbt and Airflow and wrote the team's dbt playbook.",
+ p:["Data product definition: increments, history, orchestration, privileges, naming conventions","Standards for master data, transformation patterns, reusable libraries, lineage and metadata","Data quality framework with technical and business tests, warning and critical alerts and anomaly notes","dbt playbook: no DDL, automated tests, monitoring, snapshots, docs, seeds, macros, versioning"]},
+{a:"pharma",c:"MSD",t:"LDASH, worldwide labeling dashboard",y:[2020,2022],h:4150,r:"Data modeler and BI developer",k:["Data modelling","SQL","BI","CI/CD"],
+ d:"A data product and BI reports that give near-real-time visibility of MSD's global labeling process, including artwork and promotional materials, with a tailored view for each user persona.",
+ p:["Clearer view of label extensions, artwork implementation and how label information reaches promotional materials","Helped reduce inventory discards and response times to health authorities","Defined all data product parameters and set up CI/CD","Coordinated data validation across several teams and reconciled changes in the sources"]},
+{a:"pharma",c:"MSD",t:"GCC analytics, insights and automation",y:[2019,2020],h:820,r:"Data modeler",k:["Data modelling","SQL"],
+ d:"My first MSD engagement: data modelling for the GCC analytics, insights and automation programme.",p:[]},
+{a:"pharma",c:"MSD",t:"Unified drug database for the scheduling and release tool",y:[2020,2020],h:20,r:"Data modeler",k:["Fuzzy matching","Jaro–Winkler","Data modelling"],
+ d:"Matched several drug databases into one primary database, using weighted key attributes, text functions and Jaro–Winkler distance. Defined the ingest and transformation process and the layers of the unified model.",p:[]},
+{a:"pharma",c:"BTL Medical Development",t:"Data use cases for a medical device maker",y:[2023,2024],h:170,r:"Data consultant",k:["Business analysis","Data modelling"],
+ d:"Identified and developed data use cases with the client's teams.",p:[]},
+
+/* E-commerce */
+{a:"ecom",c:"Mall.cz, later Allegro",t:"Call center reporting and BI support",y:[2018,2026],h:640,r:"BI developer, later support lead",k:["Tableau","Keboola","Daktela"],
+ d:"Central call center dashboards for the Mall Group e-shops, with KPIs and operator performance across countries and brands. I built them and kept supporting them through the Allegro acquisition.",
+ p:["Daktela extractor for Keboola and international switchboard reporting","Tableau server administration","Change requests and support from 2021 to 2026"]},
+{a:"ecom",c:"Mall.cz",t:"Domain model and SAP BW reporting migration",y:[2018,2019],h:930,r:"Data engineer and BI developer",k:["Keboola","Snowflake","SAP BW","Tableau"],
+ d:"Analysed the existing ETL, designed a new domain model and implemented it in Keboola. On top of it I migrated finance, logistics and commercial reporting from SAP BW and Analyzer to Tableau.",p:[]},
+{a:"ecom",c:"Mall.cz",t:"Unit economics model",y:[2019,2019],h:50,r:"Data engineer",k:["Keboola","Tableau"],d:"Quarterly changes to the unit economics model, critical-path analysis and BI syncs.",p:[]},
+{a:"ecom",c:"MallPay",t:"Daktela reporting migration",y:[2020,2022],h:10,r:"Data engineer and project manager",k:["Daktela","Keboola","Tableau"],d:"Moved call center reporting for MallPay to Tableau with Keboola syncs.",p:[]},
+{a:"ecom",c:"Košík.cz",t:"Warehouse and top-line reporting, SAP migration",y:[2018,2019],h:630,r:"BI developer and data engineer",k:["Keboola","GoodData","Tableau","SAP"],
+ d:"Operational reporting for the warehouse and logistics of an online grocer, then the migration of all reporting to the new SAP data.",
+ p:["Real-time KPIs: slot closing, pallet delays, route creation versus first pick, vehicle returns","Piece-rate pay model built from attendance and shift data","Reporting for sales, marketing and the warehouse rebuilt on SAP, with KPI documentation","Move to a new Tableau server, Keboola and Tableau training for the client's team"]},
+{a:"ecom",c:"Letgo",t:"Root cause analysis and analytical support",y:[2018,2019],h:370,r:"BI developer and project manager",k:["SQL","MicroStrategy"],d:"Root cause analysis followed by monthly analytical support for an online marketplace.",p:[]},
+{a:"ecom",c:"IMAGE CARE",t:"Top-line and logistics dashboards",y:[2019,2020],h:110,r:"Data engineer, BI developer and project manager",k:["Keboola","Tableau"],d:"Top-line and logistics dashboards, including stock turnover for the Le Premier brand.",p:[]},
+{a:"ecom",c:"Zoot",t:"Keboola datamart and GoodData reporting",y:[2019,2020],h:60,r:"Data engineer and project manager",k:["Keboola","GoodData"],d:"Built a Keboola datamart and moved reporting onto it.",p:[]},
+{a:"ecom",c:"Epico",t:"BI pipeline from scratch",y:[2020,2022],h:40,r:"BI developer and project manager",k:["Keboola","Snowflake","Tableau"],d:"End-to-end BI for a growing e-commerce brand: current-state analysis, pipeline, reports and onboarding of the client's team.",p:[]},
+{a:"ecom",c:"Witty Trade",t:"BI pipeline from scratch",y:[2020,2020],h:26,r:"Data engineer and BI developer",k:["Keboola","Tableau"],d:"Current-state analysis and the first version of the client's BI pipeline.",p:[]},
+{a:"ecom",c:"Sportisimo",t:"Marketing dashboard",y:[2018,2018],h:null,r:"Data engineer and BI developer",k:["Tableau"],d:"Marketing performance dashboard for a sporting goods retailer.",p:[]},
+{a:"ecom",c:"Vilgain, Mall south, Slevomat and others",t:"Data stack migrations and assessments",y:[2025,2026],h:10,r:"Solution architect",k:["Snowflake","dbt","Keboola"],d:"Short senior engagements: a Snowflake and dbt migration for Vilgain, a Keboola platform migration and proof of concept for Mall south (Mimovrste), and data stack modernisation assessments for Slevomat and others.",p:[]},
+
+/* FMCG */
+{a:"fmcg",c:"Nestlé",t:"Store check programme",y:[2009,2014],h:3290,r:PPM,k:["Excel","VBA","Databases","Reporting"],
+ d:"I ran the market monitoring programme end to end: setup and negotiation with the client, data checks and optimisation, and the final presentations and recommendations. Along the way I improved data quality and made the reporting faster.",p:[]},
+{a:"fmcg",c:"Nestlé",t:"KPIs for sales representatives",y:[2009,2014],h:760,r:PPM,k:["KPI design","Reporting"],d:"Defined and reported performance KPIs for the field sales team.",p:[]},
+{a:"fmcg",c:"Nestlé",t:"Pricing, out-of-stock and pet food analyses",y:[2009,2014],h:1230,r:PPM,k:["Pricing analysis","Reporting"],d:"Pricing analysis, out-of-stock monitoring at gas stations and a dedicated pet food category study.",p:[]},
+{a:"fmcg",c:"Ahold",t:"Pricing analysis and store checks",y:[2009,2014],h:1870,r:PPM,k:["Pricing analysis","Reporting"],d:"Regular competitive pricing analysis and in-store monitoring for a grocery retailer.",p:[]},
+{a:"fmcg",c:"Kraft Foods",t:"Store check",y:[2009,2014],h:960,r:PPM,k:["Reporting","Team management"],d:"Analysed and set up the data reporting, managed the field team and redesigned the client reports so they were easier to read and use.",p:[]},
+{a:"fmcg",c:"Henkel",t:"Store check",y:[2009,2014],h:640,r:PPM,k:["Excel","VBA","Databases"],d:"Set up the reporting; checked, exported and imported incoming data; processed it in a database; and made reporting faster with macros and advanced pivot tables.",p:[]},
+{a:"fmcg",c:"Red Bull",t:"Store checks, pub and bar audits, mystery shopping",y:[2009,2014],h:750,r:PPM,k:["Reporting"],d:"Retail and on-trade monitoring for an energy drink brand.",p:[]},
+{a:"fmcg",c:"Omega Pharma",t:"Mystery shopping and drugstore out-of-stock",y:[2009,2014],h:430,r:PPM,k:["Reporting"],d:"Mystery shopping and out-of-stock monitoring in drugstores.",p:[]},
+{a:"fmcg",c:"dm drogerie",t:"Store check",y:[2013,2014],h:230,r:PPM,k:["Reporting"],d:"In-store monitoring for a drugstore chain.",p:[]},
+{a:"fmcg",c:"Reckitt Benckiser",t:"Store check",y:[2009,2014],h:170,r:PPM,k:["Reporting"],d:"In-store monitoring of shelf presence.",p:[]},
+{a:"fmcg",c:"Philips",t:"Data mining",y:[2009,2014],h:180,r:PPM,k:["Data mining"],d:"Exploratory data mining on research data.",p:[]},
+
+/* Telco */
+{a:"telco",c:"O2 Czech Republic",t:"Quality dashboard",y:[2015,2018],h:2320,r:O2,k:["KPI design","SQL","Dashboards"],d:"Built and ran the company quality dashboard: defined the KPIs, set action steps for improvement and evaluated the results.",p:[]},
+{a:"telco",c:"O2 Czech Republic",t:"Simple Online Company transformation",y:[2015,2018],h:1340,r:O2,k:["Business analysis","Process analysis"],d:"Analytics for a large transformation that standardised and simplified almost 500 telco systems.",p:[]},
+{a:"telco",c:"O2 Czech Republic",t:"Fixed and mobile delivery performance",y:[2015,2018],h:1040,r:O2,k:["SQL","Analysis"],d:"Analysis of delivery and installation performance for fixed and mobile services.",p:[]},
+{a:"telco",c:"O2 Czech Republic",t:"Early churn and retention",y:[2015,2018],h:860,r:O2,k:["SQL","Analysis"],d:"Analyses of early churn drivers and retention activities.",p:[]},
+{a:"telco",c:"O2 Czech Republic",t:"Call center and third-party partners",y:[2015,2018],h:740,r:O2,k:["SQL","Analysis"],d:"Performance analysis of the call center and of cooperation with external partners.",p:[]},
+{a:"telco",c:"O2 Czech Republic",t:"Payments, hardware and sales code analyses",y:[2015,2018],h:1170,r:O2,k:["SQL","Analysis"],d:"Ad hoc analyses of payments, hardware sales and compliance with the sales code.",p:[]},
+{a:"telco",c:"O2 Czech Republic",t:"New data platform migration",y:[2026,2026],h:18,r:"Senior migration architect",k:["Architecture","Migration"],d:"Senior architecture support for the migration to O2's new data platform.",p:[]},
+
+/* Leadership */
+{a:"lead",c:"Joyful Craftsmen / Revolt BI",t:"CTO and Head of Delivery",y:[2023,2026],h:3400,r:"CTO and Head of Delivery",k:["Delivery management","Staffing","Hiring"],
+ d:"Led the delivery organisation after the merger of Joyful Craftsmen and Revolt BI.",
+ p:["Portfolio, staffing, seniority framework and weekly PMO reporting","Hiring and onboarding","Delivery model and tooling, including the rollout of Productive","Google Cloud partner administration"]},
+{a:"lead",c:"Revolt BI",t:"Team leader and people development",y:[2018,2023],h:2800,r:"Team leader",k:["People development","Coaching"],d:"Led a team of data consultants: one-to-ones, development plans, project staffing and internal operations.",p:[]},
+{a:"lead",c:"Revolt BI / Joyful Craftsmen",t:"Knowledge sharing and education",y:[2019,2026],h:null,r:"Organiser and speaker",k:["Knowledge sharing","Training"],d:"Organised company-wide knowledge-sharing sessions and delivery meetups, co-hosted Snowflake events and trained colleagues and clients in Tableau and Keboola.",p:[]},
+{a:"lead",c:"Revolt BI",t:"Pre-sales and technical sales",y:[2023,2025],h:150,r:"Technical pre-sales",k:["Pre-sales","Solution design"],d:"Technical support for sales: discovery calls, solution proposals and estimates.",p:[]},
+
+/* Tech */
+{a:"tech",c:"IDC CEMA",t:"Data warehouse development",y:[2024,2026],h:460,r:"Data architect and technical lead",k:["Data warehouse","Data modelling","Architecture"],d:"Long-term support of IDC's data warehouse development: architecture guidance, reviews of the delivery team's work and bi-weekly syncs with the client.",p:[]},
+{a:"tech",c:"Credaris",t:"Data project for a lending platform",y:[2026,2026],h:22,r:"Solution architect",k:["Architecture"],d:"Weekly architecture syncs and guidance for the delivery team.",p:[]},
+{a:"tech",c:"Plaček Group",t:"Proof of value on ERP and WMS data",y:[2025,2025],h:12,r:"Solution architect",k:["ERP","WMS","Proof of value"],d:"Proof of value combining ERP and warehouse management data.",p:[]},
+{a:"tech",c:"Sharp Poland",t:"BI platform proof of concept",y:[2021,2021],h:26,r:"Data engineer",k:["Keboola","Snowflake","Tableau","SAP"],d:"Proof of concept of a Keboola, Snowflake and Tableau stack connected to SAP, focused on logistics performance.",p:[]},
+{a:"tech",c:"Keboola",t:"Platform operations support",y:[2020,2021],h:10,r:"Data engineer",k:["Keboola"],d:"Support tickets, extractor and transformation fixes, and training.",p:[]},
+{a:"tech",c:"AIMTEC, QUENYA, TPF Group",t:"Tableau implementations and analyses",y:[2019,2020],h:6,r:"BI developer",k:["Tableau"],d:"A Tableau implementation for AIMTEC, Tableau support for QUENYA and the Travelking analysis for TPF Group.",p:[]},
+
+/* Public */
+{a:"public",c:"Hlídač státu",t:"Pro bono insolvency analysis",y:[2019,2019],h:60,r:"BI developer and project manager",k:["SQL","Tableau"],d:"Pro bono analysis of insolvency data for the Czech public-spending watchdog.",p:[]}
 ];
 
-const fmt=n=>n==null?"":n>=1000?(n/1000).toFixed(1).replace(/\.0$/,"")+"k h":n+" h";
-const esc=s=>s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
-const state={sector:null,tech:null,q:"",group:null};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmtH=h=>h==null?"":(h>=1000?(h/1000).toFixed(1).replace(".0","")+"k":h)+" h";
+const yrs=y=>y[0]===y[1]?y[0]:y[0]+"–"+y[1];
+const col=a=>`var(--${a})`;
 
-const sectors=[...new Set(P.map(p=>p.sector))];
-const techCount={};P.forEach(p=>p.tech.forEach(t=>techCount[t]=(techCount[t]||0)+1));
-const techs=["dbt","Snowflake","Keboola","Tableau","SQL","Data modelling","AWS Glue","WhereScape","SAP","GoodData","Airflow"].filter(t=>techCount[t]);
+/* about stats */
+const total=Object.values(HRS).reduce((s,d)=>s+Object.values(d).reduce((a,b)=>a+b,0),0);
+const clients=new Set(P.flatMap(p=>p.c.split(/,| and |\//).map(s=>s.trim()).filter(Boolean))).size;
+document.getElementById("about").insertAdjacentText("beforeend",` That adds up to ${P.length} projects and roughly ${Math.round(total/1000)},000 hours of work.`);
 
-function chips(el,items,key){
-  const box=document.getElementById(el);
-  const mk=(label,val)=>{const b=document.createElement("button");b.className="chip";b.textContent=label;b.setAttribute("aria-pressed",state[key]===val);
-    b.onclick=()=>{state[key]=state[key]===val&&val!==null?null:val;if(key==="sector")state.group=null;render();};b.dataset.val=val??"";return b;};
-  box.appendChild(mk("All",null));items.forEach(i=>box.appendChild(mk(i,i)));
-}
-chips("f-sector",sectors,"sector");chips("f-tech",techs,"tech");
-document.getElementById("q").addEventListener("input",e=>{state.q=e.target.value.toLowerCase();render();});
-
-function render(){
-  document.querySelectorAll("#f-sector .chip").forEach(b=>b.setAttribute("aria-pressed",String((b.dataset.val||null)===state.sector)));
-  document.querySelectorAll("#f-tech .chip").forEach(b=>b.setAttribute("aria-pressed",String((b.dataset.val||null)===state.tech)));
-  const list=P.filter(p=>(!state.sector||p.sector===state.sector)&&(!state.tech||p.tech.includes(state.tech))&&(!state.group||p.group===state.group)&&
-    (!state.q||[p.client,p.title,p.sum,p.det,p.role,...p.tech,...p.pts].join(" ").toLowerCase().includes(state.q)))
-    .sort((a,b)=>{const w=p=>p.id==='lead'?-1:(p.hours||0);return b.y1-a.y1||w(b)-w(a);});
-  const c=document.getElementById("count");
-  c.innerHTML=`${list.length} of ${P.length} projects`+(state.group?` · client: <b>${esc(state.group)}</b> <a href="#" id="clr">clear</a>`:"");
-  if(state.group)document.getElementById("clr").onclick=e=>{e.preventDefault();state.group=null;render();};
-  const L=document.getElementById("list");
-  if(!list.length){L.innerHTML='<div class="empty">No project matches these filters.</div>';return;}
-  L.innerHTML=list.map(p=>`<article class="proj" id="p-${p.id}">
-   <button aria-expanded="false"><span class="bar" style="background:${SECTOR_COLORS[p.sector]}"></span>
-    <span class="ph"><span class="pclient">${esc(p.client)} · ${esc(p.sector)}</span><span class="ptitle">${esc(p.title)}</span><span class="psum">${esc(p.sum)}</span>
-     <span class="tags">${p.tech.map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</span></span>
-    <span class="pmeta"><span class="yrs">${p.y0===p.y1?p.y0:p.y0+" – "+p.y1}</span>${p.hours?`<span class="hrs">${fmt(p.hours)}</span>`:""}<span class="chev">▸</span></span>
-   </button>
-   <div class="pd"><div class="role">Role: <b>${esc(p.role)}</b></div>${p.det?`<p>${esc(p.det)}</p>`:""}${p.pts.length?`<ul>${p.pts.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}</div>
-  </article>`).join("");
-  L.querySelectorAll(".proj>button").forEach(b=>b.onclick=()=>{const a=b.parentElement;a.classList.toggle("open");b.setAttribute("aria-expanded",a.classList.contains("open"));});
-}
-render();
+/* areas */
+const areaHours={};Object.values(HRS).forEach(d=>Object.entries(d).forEach(([a,v])=>areaHours[a]=(areaHours[a]||0)+v));
+const maxA=Math.max(...Object.values(areaHours));
+const L=document.getElementById("arealist");
+L.innerHTML=AREAS.map(A=>{
+  const ps=P.filter(p=>p.a===A.id).sort((x,y)=>y.y[1]-x.y[1]||(y.h||0)-(x.h||0));
+  const y0=Math.min(...ps.map(p=>p.y[0])),y1=Math.max(...ps.map(p=>p.y[1]));
+  return `<div class="area" id="area-${A.id}">
+  <button aria-expanded="false" aria-controls="pl-${A.id}">
+    <span class="sw" style="background:${col(A.id)}"></span>
+    <span class="aname">${A.name}<small>${A.sub}</small></span>
+    <span class="acol"><strong>${y0===y1?y0:y0+"–"+y1}</strong>years</span>
+    <span class="acol"><strong>${ps.length}</strong>${ps.length>1?"projects":"project"}</span>
+    <span class="acol"><strong>${Math.round(areaHours[A.id]).toLocaleString("en")} h</strong><span class="hbar"><i style="width:${areaHours[A.id]/maxA*100}%;background:${col(A.id)}"></i></span></span>
+    <span class="plus" aria-hidden="true">+</span>
+  </button>
+  <div class="plist" id="pl-${A.id}">${ps.map(p=>`<div class="proj">
+    <button aria-expanded="false"><span class="pt">${esc(p.t)}<span class="pc">${esc(p.c)}<span class="m">, ${yrs(p.y)}</span></span></span>
+    <span class="py">${yrs(p.y)}</span><span class="ph">${fmtH(p.h)}</span><span class="chev" aria-hidden="true">▸</span></button>
+    <div class="pd"><p class="r">Role: <b>${esc(p.r)}</b></p><p>${esc(p.d)}</p>${p.p.length?`<ul>${p.p.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}
+    <div class="tags">${p.k.map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div></div></div>`).join("")}</div></div>`;}).join("");
+function toggle(el,force){const open=force??!el.classList.contains("open");el.classList.toggle("open",open);el.querySelector(":scope>button").setAttribute("aria-expanded",open);}
+L.querySelectorAll(".area>button").forEach(b=>b.onclick=()=>toggle(b.parentElement));
+L.querySelectorAll(".proj>button").forEach(b=>b.onclick=()=>toggle(b.parentElement));
+function openArea(id){const el=document.getElementById("area-"+id);toggle(el,true);el.scrollIntoView({block:"start"});history.replaceState(null,"","#area-"+id);}
+if(location.hash.startsWith("#area-")){const id=location.hash.slice(6);if(document.getElementById("area-"+id))toggle(document.getElementById("area-"+id),true);}
 
 /* chart */
-const H={"2018":{"Internal (Revolt BI / JC)":256,"Košík.cz":459,"Letgo":281,"Mall / Allegro":167,"Other clients":4},"2019":{"Internal (Revolt BI / JC)":720,"Košík.cz":175,"Letgo":94,"MSD":532,"Mall / Allegro":1091,"Other clients":206},"2020":{"Internal (Revolt BI / JC)":369,"MSD":1480,"Mall / Allegro":31,"Other clients":98},"2021":{"Internal (Revolt BI / JC)":415,"MSD":2744,"Mall / Allegro":30,"Other clients":26},"2022":{"Internal (Revolt BI / JC)":683,"MSD":2614,"Mall / Allegro":21},"2023":{"BTL Medical":93,"Internal (Revolt BI / JC)":624,"MSD":1146,"Mall / Allegro":40,"Other clients":2},"2024":{"BTL Medical":76,"IDC":125,"Internal (Revolt BI / JC)":580,"MSD":2454,"Mall / Allegro":62,"Other clients":2},"2025":{"IDC":281,"Internal (Revolt BI / JC)":540,"MSD":2384,"Mall / Allegro":168,"Other clients":16},"2026":{"IDC":52,"Internal (Revolt BI / JC)":2027,"MSD":98,"Mall / Allegro":94,"Other clients":44}};
-const groups=["MSD","Mall / Allegro","Košík.cz","Letgo","IDC","BTL Medical","Other clients","Internal (Revolt BI / JC)"];
-const total=Object.values(H).reduce((s,d)=>s+Object.values(d).reduce((a,b)=>a+b,0),0);
-document.getElementById("k-hrs").textContent=Math.round(total/1000)+"k";
+const ORDER=["fmcg","telco","ecom","public","tech","pharma","lead"];
+const NAME=Object.fromEntries(AREAS.map(a=>[a.id,a.name]));
 function chart(){
-  const el=document.getElementById("chart"),W=el.clientWidth||900,Ht=320,m={t:10,r:8,b:28,l:44};
-  const years=Object.keys(H),max=Math.max(...years.map(y=>Object.values(H[y]).reduce((a,b)=>a+b,0)));
-  const top=Math.ceil(max/500)*500,iw=W-m.l-m.r,ih=Ht-m.t-m.b,bw=iw/years.length,y=v=>m.t+ih-v/top*ih;
-  let s=`<svg width="${W}" height="${Ht}" role="img" aria-label="Tracked hours per year by client">`;
-  for(let v=0;v<=top;v+=500){s+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${m.l-8}" y="${y(v)+4}" text-anchor="end">${v?v/1000+"k":0}</text>`;}
-  years.forEach((yr,i)=>{let acc=0;const x=m.l+i*bw+bw*.18,w=bw*.64;
-    groups.forEach(g=>{const v=H[yr][g];if(!v)return;const y0=y(acc+v),h=y(acc)-y0;acc+=v;
-      s+=`<rect class="seg-r" x="${x}" y="${y0}" width="${w}" height="${Math.max(h-1,0.5)}" rx="2" fill="${COLORS[g]}" data-y="${yr}" data-g="${g}" data-v="${v}"/>`;});
-    s+=`<text x="${x+w/2}" y="${Ht-8}" text-anchor="middle">${yr}</text><text x="${x+w/2}" y="${y(acc)-6}" text-anchor="middle" style="font-weight:600;fill:var(--ink)">${(acc/1000).toFixed(1)}k</text>`;});
+  const el=document.getElementById("chart"),W=el.clientWidth,narrow=W<620,Ht=narrow?260:330,m={t:22,r:4,b:60,l:narrow?30:40};
+  const years=Object.keys(HRS),top=3500,iw=W-m.l-m.r,ih=Ht-m.t-m.b,bw=iw/years.length,y=v=>m.t+ih-v/top*ih;
+  let s=`<svg width="${W}" height="${Ht}" role="img" aria-label="Hours worked per year by industry, 2009 to 2026">`;
+  for(let v=0;v<=top;v+=1000)s+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--rule)"/><text x="${m.l-8}" y="${y(v)+4}" text-anchor="end">${v?v/1000+"k":"0"}</text>`;
+  years.forEach((yr,i)=>{let acc=0;const x=m.l+i*bw+bw*.12,w=bw*.76;
+    ORDER.forEach(a=>{const v=HRS[yr][a];if(!v)return;const y0=y(acc+v),h=y(acc)-y0;acc+=v;
+      s+=`<rect class="s" data-a="${a}" data-y="${yr}" x="${x}" y="${y0}" width="${w}" height="${Math.max(h-1.5,1)}" rx="2" fill="${col(a)}" tabindex="-1"/>`;});
+    if(!narrow||i%2===0)s+=`<text x="${x+w/2}" y="${m.t+ih+18}" text-anchor="middle">${narrow?"’"+yr.slice(2):yr}</text>`;
+    s+=`<rect class="hit" data-y="${yr}" x="${m.l+i*bw}" y="${m.t}" width="${bw}" height="${ih}" fill="transparent"/>`;});
+  const ex=v=>m.l+(v-2009)/18*iw;
+  s+=`<g class="emp">`+EMP.map(([a,b,n])=>{const x0=ex(a)+2,x1=ex(Math.min(b,2027))-2;return `<rect x="${x0}" y="${m.t+ih+30}" width="${x1-x0}" height="22" rx="4" fill="var(--ink)"/><text x="${x0+8}" y="${m.t+ih+45}">${x1-x0>90?n:n.split(" ")[0]}</text>`}).join("")+`</g>`;
   el.innerHTML=s+"</svg>";
   const tip=document.getElementById("tip"),wrap=el.parentElement;
-  el.querySelectorAll("rect").forEach(r=>{
-    r.addEventListener("mousemove",e=>{const b=wrap.getBoundingClientRect(),yr=r.dataset.y,tot=Object.values(H[yr]).reduce((a,c)=>a+c,0);
-      tip.innerHTML=`<b>${yr} · ${r.dataset.g}</b><br>${(+r.dataset.v).toLocaleString("en")} h (${Math.round(r.dataset.v/tot*100)} % of the year)`;
-      tip.style.opacity=1;let lx=e.clientX-b.left+14;if(lx>b.width-200)lx-=220;tip.style.left=lx+"px";tip.style.top=(e.clientY-b.top-10)+"px";});
+  el.querySelectorAll("rect.hit").forEach(r=>{
+    const yr=r.dataset.y,d=HRS[yr],tot=Object.values(d).reduce((a,b)=>a+b,0);
+    r.addEventListener("mousemove",e=>{const b=wrap.getBoundingClientRect();
+      tip.innerHTML=`<b>${yr}</b>, ${tot.toLocaleString("en")} h`+ORDER.filter(a=>d[a]).reverse().map(a=>`<div><span><i style="background:${col(a)}"></i>${NAME[a]}</span><span>${d[a].toLocaleString("en")}</span></div>`).join("");
+      tip.style.opacity=1;let lx=e.clientX-b.left+16;if(lx>b.width-230)lx=e.clientX-b.left-236;tip.style.left=lx+"px";tip.style.top=Math.max(8,e.clientY-b.top-40)+"px";});
     r.addEventListener("mouseleave",()=>tip.style.opacity=0);
-    r.style.cursor="pointer";r.addEventListener("click",()=>pick(r.dataset.g));});
+    r.style.cursor="pointer";
+    r.addEventListener("click",e=>{const els=document.elementsFromPoint(e.clientX,e.clientY).find(n=>n.classList&&n.classList.contains("s"));
+      const a=els?els.dataset.a:ORDER.filter(a=>d[a]).sort((p,q)=>d[q]-d[p])[0];openArea(a);});
+    r.addEventListener("mouseenter",()=>{});
+  });
 }
-function pick(g){state.group=g;state.sector=null;state.tech=null;render();document.getElementById("projects").scrollIntoView();}
-document.getElementById("legend").innerHTML=groups.map(g=>`<button data-g="${g}"><i style="background:${COLORS[g]}"></i>${g}</button>`).join("");
-document.querySelectorAll("#legend button").forEach(b=>b.onclick=()=>pick(b.dataset.g));
-chart();addEventListener("resize",()=>{clearTimeout(window._r);window._r=setTimeout(chart,150);});
-
-/* career timeline */
-const T0=2005,T1=2027,pct=v=>((v-T0)/(T1-T0)*100);
-const TL=[
- {who:"Education",sm:"CTU Prague · Univ. of South Bohemia",segs:[[2005,2010.5,"Mathematical modelling","var(--c5)"]]},
- {who:"PPM Factum",sm:"Client service analyst / PM",segs:[[2009,2015,"FMCG market research","var(--c4)"]]},
- {who:"O2 Czech Republic",sm:"Business analyst",segs:[[2015,2018.5,"Telco analytics","var(--c3)"]]},
- {who:"Revolt BI",sm:"Data engineer → data modeler → team leader",segs:[[2018.5,2023.75,"Data consulting","var(--c1)"]]},
- {who:"Joyful Craftsmen / Revolt BI",sm:"CTO & Head of Delivery",segs:[[2023.75,2026.95,"Leadership","var(--c2)"]]},
- {who:"MSD (as client)",sm:"Longest engagement",segs:[[2019.7,2026.3,"Pharma data platforms","color-mix(in srgb,var(--c1) 55%,var(--c7))"]]}
-];
-document.getElementById("tl").innerHTML=TL.map(r=>`<div class="who">${r.who}<small>${r.sm}</small></div><div class="track">${r.segs.map(([a,b,l,c])=>`<div class="seg" style="left:${pct(a)}%;width:${pct(b)-pct(a)}%;background:${c}" title="${l}">${l}</div>`).join("")}</div>`).join("")
- +`<div class="axis">${[2005,2009,2013,2017,2021,2025].map(y=>`<span style="left:${pct(y)}%">${y}</span>`).join("")}</div>`;
+document.getElementById("legend").innerHTML=ORDER.map(a=>`<button data-a="${a}"><i style="background:${col(a)}"></i>${NAME[a]}</button>`).join("");
+document.querySelectorAll("#legend button").forEach(b=>b.onclick=()=>openArea(b.dataset.a));
+let rt,lastW=0;new ResizeObserver(()=>{const w=document.getElementById("chart").clientWidth;if(w===lastW)return;lastW=w;clearTimeout(rt);rt=setTimeout(chart,60);}).observe(document.getElementById("chart"));
 
 /* skills */
-const SK=[["Business analysis",10],["Data analysis",10],["Data modelling",9],["dbt",9],["Redshift",9],["Teamwork",9],["Keboola",8],["Snowflake",8],["SQL",8],["Tableau",8],["Project management",8],["Scrum",8],["PowerDesigner",8],["Databricks",7],["Feature engineering",7],["WhereScape",6],["Power BI",5],["Spotfire",4],["Qlik",3]];
-document.getElementById("skilllist").innerHTML=SK.map(([n,v])=>`<div class="skill"><span>${n}</span><span class="sbar"><i style="width:${v*10}%"></i></span><span>${v}</span></div>`).join("");
+const SK=[["Business analysis",10],["Data analysis",10],["Data modelling",9],["dbt",9],["Redshift",9],["Teamwork",9],["SQL",8],["Snowflake",8],["Keboola",8],["Tableau",8],["Project management",8],["Scrum",8],["PowerDesigner",8],["Databricks",7],["Feature engineering",7],["WhereScape",6],["Power BI",5],["Spotfire",4],["Qlik",3]];
+document.getElementById("skills").innerHTML=SK.map(([n,v])=>`<div class="skill"><span>${n}</span><span class="dots" role="img" aria-label="${v} out of 10">${Array.from({length:10},(_,i)=>`<i class="${i<v?"f":""}"></i>`).join("")}</span></div>`).join("");
 </script>
 </body>
 </html>
