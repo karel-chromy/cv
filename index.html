@@ -4,200 +4,278 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Karel Chromý, data architect and delivery lead</title>
-<meta name="description" content="Interactive CV of Karel Chromý: 17 years in data, from FMCG market research and telco analytics to enterprise data platforms.">
+<meta name="description" content="Interactive CV of Karel Chromý: 17 years in data, from FMCG market research and telco analytics to enterprise data platforms and delivery leadership.">
 <meta property="og:title" content="Karel Chromý, data architect and delivery lead">
+<meta property="og:description" content="17 years in data. Projects, career timeline, strengths and skills.">
 <meta property="og:image" content="https://karel-chromy.github.io/cv/photo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#edf0f4;--surface:#ffffff;--ink:#18202e;--slate:#5b6576;--rule:#d5dbe4;
-  --blue:#2b3fcf;--ochre:#b8862b;
-  --fmcg:#b8862b;--telco:#2b3fcf;--ecom:#a8326e;--pharma:#0e7c6b;--tech:#6b5bd6;--public:#6a8f2e;--lead:#8792a6;
-  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
-  --body:"Public Sans",ui-sans-serif,system-ui,sans-serif;
+  --navy:#16224a;--navy-2:#22306a;--ink:#1b2236;--paper:#f4f5f8;--surface:#fff;--muted:#667089;--line:#dfe3ea;--gold:#c9a24a;--focus:#3d5bc9;
+  --pharma:#2e8079;--ecom:#b4577a;--fmcg:#c9a24a;--telco:#3d5bc9;--lead:#9aa3b5;--tech:#7f6fd0;--public:#79974a;
+  --exec:#7a3d8a;--infl:#d4802a;--rel:#2f6fb5;--strat:#2e8a5f;
+  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;--body:"Public Sans",ui-sans-serif,system-ui,sans-serif;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--body);font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
-a{color:var(--blue);text-underline-offset:3px}
-:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
-.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
-h2{font:600 clamp(28px,3.4vw,40px)/1.1 var(--display);letter-spacing:-.015em;margin:0 0 10px}
-.intro{color:var(--slate);max-width:62ch;margin:0 0 30px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16.5px/1.6 var(--body);font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1160px;margin:0 auto;padding-inline:32px}
+section{padding-block:72px 8px}
+h2{font:700 clamp(30px,3.6vw,44px)/1.05 var(--display);letter-spacing:-.02em;margin:0 0 10px}
+h3{font:700 22px/1.2 var(--display);margin:0 0 6px;letter-spacing:-.01em}
+.intro{color:var(--muted);max-width:60ch;margin:0 0 32px}
+.card{background:var(--surface);border-radius:16px;padding:28px}
 
-/* hero */
-.hero{display:grid;grid-template-columns:minmax(260px,380px) 1fr;gap:56px;align-items:end;padding-block:56px 40px}
-.photo{position:relative}
-.photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;position:relative;z-index:1}
-.photo::before{content:"";position:absolute;inset:18px -18px -18px 18px;background:var(--ochre);border-radius:6px;opacity:.9}
-h1{font:800 clamp(56px,9vw,124px)/.88 var(--display);letter-spacing:-.035em;margin:0 0 26px;font-variation-settings:"opsz" 96}
-h1 span{display:block}
-.role{font:600 clamp(19px,2vw,24px)/1.3 var(--display);margin:0 0 14px;max-width:30ch}
-.hero p.about{color:var(--slate);max-width:58ch;margin:0 0 26px}
-.actions{display:flex;flex-wrap:wrap;gap:10px}
-.btn{font:600 15px/1 var(--body);padding:12px 18px;border-radius:999px;border:1.5px solid var(--ink);color:var(--ink);background:transparent;text-decoration:none;cursor:pointer}
-.btn.primary{background:var(--ink);color:var(--paper)}
-.btn:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+/* HERO */
+.hero{background:var(--navy);color:#fff;padding-block:64px 70px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-300px;top:-260px;width:520px;height:520px;border-radius:50%;border:1px solid rgba(201,162,74,.35)}
+.hero .wrap{display:grid;grid-template-columns:300px 1fr;gap:60px;align-items:center;position:relative;z-index:1}
+.portrait{border-radius:20px;overflow:hidden;box-shadow:0 0 0 6px var(--navy),0 0 0 7px rgba(201,162,74,.7)}
+.portrait img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+h1{font:800 clamp(52px,7.4vw,96px)/.92 var(--display);letter-spacing:-.035em;margin:0 0 18px}
+.role{font:500 clamp(19px,2vw,23px)/1.35 var(--display);color:var(--gold);margin:0 0 18px}
+.about{color:#c9cfe2;max-width:56ch;margin:0 0 28px}
+.contact{display:flex;flex-wrap:wrap;gap:10px}
+.contact a,.contact button{font:500 15px/1 var(--body);color:#fff;text-decoration:none;padding:12px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.04);cursor:pointer}
+.contact a:hover,.contact button:hover{background:#fff;color:var(--navy)}
+.contact .pri{background:var(--gold);border-color:var(--gold);color:var(--navy);font-weight:600}
+.facts{display:flex;gap:36px;margin-top:36px;padding-top:24px;border-top:1px solid rgba(255,255,255,.14);flex-wrap:wrap}
+.facts div{font-size:14px;color:#aab3cf;line-height:1.35}
+.facts b{display:block;font:700 28px/1.1 var(--display);color:#fff}
 
-/* career strip */
-.career{padding-block:48px 20px}
-.strip{background:var(--surface);border-radius:10px;padding:26px 26px 18px;position:relative}
-#chart{width:100%;min-width:0}
-#chart svg{display:block;overflow:visible;max-width:100%}
-#chart text{font:12px var(--body);fill:var(--slate)}
-#chart .emp text{font:600 12.5px var(--body);fill:#fff}
-#chart rect.s{cursor:pointer;transition:opacity .15s}
-#chart.dim rect.s{opacity:.25}
-#chart.dim rect.s.on{opacity:1}
-.tip{position:absolute;pointer-events:none;background:var(--ink);color:#fff;padding:10px 12px;border-radius:8px;font-size:13px;line-height:1.5;opacity:0;transition:opacity .12s;z-index:3;min-width:190px}
-.tip b{font-family:var(--display);font-size:15px}
-.tip i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px}
-.tip div{display:flex;justify-content:space-between;gap:14px}
-.legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:16px}.legend button{all:unset;cursor:pointer;font-size:14px;display:flex;align-items:center;gap:7px;padding:2px 0}.legend button:hover{color:var(--blue)}.legend i{width:11px;height:11px;border-radius:3px}
-.foot{font-size:13px;color:var(--slate);margin:14px 0 0;max-width:90ch}
+/* STREAM */
+#stream{position:relative}
+#stream svg{display:block;width:100%;overflow:visible}
+#stream text{font:12.5px var(--body);fill:var(--muted)}
+#stream .lab{fill:#fff;font-weight:600;font-size:12.5px;pointer-events:none}
+#stream path.layer{cursor:pointer;transition:opacity .2s}
+#stream.hl path.layer{opacity:.22}
+#stream.hl path.layer.on{opacity:1}
+#stream .emp text{font:600 13px var(--body);fill:var(--ink)}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:#fff;padding:12px 14px;border-radius:10px;font-size:13px;line-height:1.55;opacity:0;transition:opacity .12s;z-index:4;min-width:220px}
+.tip b{font:700 16px var(--display)}
+.tip .row{display:flex;justify-content:space-between;gap:16px}
+.tip i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:20px}
+.legend button{all:unset;cursor:pointer;display:flex;align-items:center;gap:8px;font-size:14px}
+.legend button:hover{text-decoration:underline;text-underline-offset:3px}
+.legend i{width:12px;height:12px;border-radius:50%}
+.note{font-size:13px;color:var(--muted);margin:16px 0 0;max-width:95ch}
+.split{margin-top:28px}
+.split h3{font-size:18px}
+.sbar{display:flex;height:16px;border-radius:99px;overflow:hidden;margin:12px 0 14px;gap:2px}
+.sbar span{display:block;height:100%}
+.slegend{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.slegend div{font-size:13.5px;color:var(--muted);line-height:1.35}
+.slegend b{display:block;font:700 20px/1.2 var(--display);color:var(--ink)}
+.slegend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
 
-/* areas */
-.areas{padding-block:56px 30px}
-.area{border-top:1.5px solid var(--ink)}
-.area:last-child{border-bottom:1.5px solid var(--ink)}
-.area>button{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:grid;grid-template-columns:18px minmax(0,1fr) 120px 110px 200px 28px;gap:20px;align-items:center;padding:22px 6px}
-.area>button:hover .aname{color:var(--blue)}
-.sw{width:18px;height:18px;border-radius:4px}
-.aname{font:600 clamp(21px,2.4vw,28px)/1.15 var(--display);letter-spacing:-.01em;transition:color .15s}
-.aname small{display:block;font:400 14.5px/1.4 var(--body);color:var(--slate);letter-spacing:0;margin-top:3px}
-.acol{font-size:14.5px;color:var(--slate)}
-.acol strong{display:block;color:var(--ink);font-weight:600;font-size:16px}
-.acol .hbar{margin-top:6px}
-.hbar{height:8px;background:var(--rule);border-radius:99px;overflow:hidden}
-.hbar i{display:block;height:100%;border-radius:99px}
-.plus{font:400 28px/1 var(--display);text-align:center;transition:transform .25s}
-.area.open .plus{transform:rotate(45deg)}
-.plist{display:none;padding:0 0 26px 38px}
-.area.open .plist{display:block}
+/* PROJECTS */
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.tab{all:unset;cursor:pointer;display:flex;align-items:center;gap:10px;padding:11px 16px 11px 12px;border-radius:12px;background:var(--surface);border:1.5px solid transparent;font-weight:500;font-size:15px}
+.tab i{width:14px;height:14px;border-radius:50%;flex:none}
+.tab small{color:var(--muted);font-weight:400}
+.tab:hover{border-color:var(--line)}
+.tab[aria-selected=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.tab:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+#panel{min-height:120px}
+.empty{padding:34px;border:1.5px dashed #c4cad6;border-radius:16px;color:var(--muted);text-align:center}
+.phead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:18px}
+.phead p{margin:0;color:var(--muted)}
+.phead .tot{font:700 26px/1 var(--display);text-align:right}
+.phead .tot small{display:block;font:400 13px var(--body);color:var(--muted);margin-top:6px}
+.gantt{--lab:320px;--hrs:76px}
+.gaxis,.grow>button{display:grid;grid-template-columns:var(--lab) 1fr var(--hrs);gap:18px;align-items:center}
+.gaxis{font-size:12px;color:var(--muted);padding:0 0 8px;border-bottom:1px solid var(--line)}
+.ticks{position:relative;height:16px}
+.ticks span{position:absolute;transform:translateX(-50%)}
+.grow{border-bottom:1px solid var(--line)}
+.grow>button{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:var(--lab) 1fr var(--hrs);gap:18px;align-items:center;padding:13px 0;cursor:pointer}
+.grow>button:hover .gt{text-decoration:underline;text-underline-offset:3px}
+.gt{font-weight:600;line-height:1.3;display:block}
+.gc{display:block;font-size:13.5px;color:var(--muted);margin-top:1px}
+.track{position:relative;height:28px}
+.track i{position:absolute;top:2px;bottom:2px;width:1px;background:var(--line)}
+.track b{position:absolute;top:8px;height:12px;border-radius:99px;min-width:8px}
+.gh{text-align:right;font-size:14px;color:var(--ink);font-weight:500}
+.gd{display:none;padding:4px 0 22px;max-width:78ch;margin-left:calc(var(--lab) + 18px)}
+.grow.open .gd{display:block}
+.grow.open .gt{color:var(--focus)}
+.gd .r{margin:0 0 8px;font-size:15px}
+.gd p{margin:0 0 10px}
+.gd ul{margin:0 0 12px;padding-left:20px}
+.gd li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:13px;padding:4px 11px;border-radius:99px;background:var(--paper);border:1px solid var(--line)}
 
-/* projects inside an area */
-.proj{border-top:1px solid var(--rule)}
-.proj>button{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) 150px 92px 20px;gap:18px;align-items:baseline;padding:15px 4px}
-.proj>button:hover .pt{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px}
-.pt{font-weight:600;font-size:17px}
-.pc .m{display:none}
-@media (max-width:900px){.pc .m{display:inline}}
-.pc{display:block;font-size:14.5px;color:var(--slate);font-weight:400;margin-top:2px}
-.py,.ph{font-size:14.5px;color:var(--slate)}
-.ph{text-align:right;color:var(--ink);font-weight:500}
-.chev{font-size:13px;color:var(--slate);transition:transform .2s;justify-self:end}
-.proj.open .chev{transform:rotate(90deg)}
-.pd{display:none;padding:2px 4px 22px;max-width:76ch}
-.proj.open .pd{display:block}
-.pd .r{font-size:15px;margin:0 0 10px}
-.pd .r b{font-weight:600}
-.pd p{margin:0 0 10px}
-.pd ul{margin:0 0 12px;padding-left:20px}
-.pd li{margin:5px 0}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
-.tag{font-size:13px;padding:4px 10px;border-radius:99px;background:var(--surface);border:1px solid var(--rule)}
+/* PERSONALITY */
+.two{display:grid;grid-template-columns:.9fr 1.1fr;gap:22px;align-items:start}
+.type{font:800 64px/1 var(--display);letter-spacing:.02em;margin:4px 0 6px}
+.type span{color:var(--navy-2)}
+.mbti .lead{color:var(--muted);margin:0 0 24px}
+.dim{margin:0 0 20px}
+.dim .t{display:flex;justify-content:space-between;font-size:14px;margin-bottom:6px}
+.dim .t b{font-weight:600}
+.dim .t .lo{color:var(--muted)}
+.dbar{display:flex;height:12px;border-radius:99px;overflow:hidden;background:var(--line)}
+.dbar span{height:100%}
+.dim p{margin:6px 0 0;font-size:13.5px;color:var(--muted)}
+.domains{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 18px;font-size:13.5px}
+.domains i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+.top10{list-style:none;margin:0;padding:0;counter-reset:n}
+.top10 li{display:grid;grid-template-columns:34px 1fr;gap:6px 12px;padding:11px 0;border-bottom:1px solid var(--line)}
+.top10 .n{font:700 20px/1.2 var(--display);color:var(--muted)}
+.top10 b{font-weight:600}
+.top10 b i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-left:8px;vertical-align:1px}
+.top10 span.d{grid-column:2;font-size:14px;color:var(--muted);line-height:1.45}
+.rest{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.rest span{font-size:12.5px;padding:4px 9px;border-radius:99px;border:1px solid var(--line);color:var(--muted)}
+.rest span em{font-style:normal;opacity:.7;margin-right:4px}
 
-/* skills */
-.bottom{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;padding-block:56px}
-.sk{display:grid;grid-template-columns:repeat(2,1fr);gap:4px 36px}
-.skill{display:grid;grid-template-columns:1fr 110px;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--rule);font-size:15.5px}
-.dots{display:flex;gap:3px}
-.dots i{flex:1;height:8px;border-radius:2px;background:var(--rule)}
-.dots i.f{background:var(--ink)}
-.edu dl{margin:0}
-.edu dt{font:600 18px/1.3 var(--display);margin-top:18px}
-.edu dt:first-child{margin-top:0}
-.edu dd{margin:4px 0 0;color:var(--slate);font-size:15.5px}
-footer{padding-block:28px 60px;color:var(--slate);font-size:14px;border-top:1px solid var(--rule)}
+/* SKILLS */
+.sgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.sgroup ul{list-style:none;margin:14px 0 0;padding:0}
+.sgroup li{display:flex;justify-content:space-between;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.sgroup li:last-child{border:0}
+.lvl{display:flex;gap:4px}
+.lvl i{width:22px;height:6px;border-radius:99px;background:var(--line)}
+.lvl i.f{background:var(--navy-2)}
+.lvlkey{display:flex;gap:22px;font-size:13.5px;color:var(--muted);margin:-14px 0 24px;flex-wrap:wrap}
+.lvlkey span{display:flex;align-items:center;gap:8px}
+
+/* EDUCATION */
+.edu{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.edu .card p{margin:4px 0 0;color:var(--muted);font-size:15px}
+.edu .yr{font-size:13px;color:var(--muted);margin-bottom:6px}
+
+footer{background:var(--navy);color:#c9cfe2;margin-top:80px;padding-block:44px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer b{font:700 22px var(--display);color:#fff}
+footer a{color:#fff}
 
 @media (max-width:900px){
-  .hero{grid-template-columns:1fr;gap:34px;padding-top:32px}
-  .photo{max-width:240px}
   .wrap{padding-inline:20px}
-  .strip{padding:18px 12px 12px}
-  .area>button{grid-template-columns:16px minmax(0,1fr) 28px;gap:14px}
-  .area>button .acol,.area>button .hbar{display:none}
-  .plist{padding-left:0}
-  .proj>button{grid-template-columns:minmax(0,1fr) 20px}
-  .py,.ph{display:none}
-  .bottom{grid-template-columns:1fr}
-  .sk{grid-template-columns:1fr}
+  .hero{padding-block:36px 48px}
+  .hero .wrap{grid-template-columns:1fr;gap:32px}
+  .portrait{max-width:220px}
+  .facts{gap:22px}
+  .slegend{grid-template-columns:repeat(3,1fr)}
+  .gantt{--lab:1fr;--hrs:60px}
+  .gaxis{display:none}
+  .grow>button{grid-template-columns:1fr 60px;gap:6px 12px}
+  .grow>button .track{grid-column:1 / -1;grid-row:2}
+  .gd{margin-left:0}
+  .two,.sgrid,.edu{grid-template-columns:1fr}
+  .card{padding:20px}
 }
 @media print{
-  body{background:#fff;font-size:12.5px}.actions,.tip{display:none}
-  .plist,.pd{display:block!important}.strip{padding:0}.photo::before{display:none}
-  .area,.proj{break-inside:avoid}
+  body{background:#fff;font-size:12px}.hero{background:#fff;color:var(--ink)}.hero::after,.contact button{display:none}
+  .about,.facts div{color:var(--muted)}.facts b,.contact a{color:var(--ink)}
+  .tabs,.empty,.tip{display:none}.gd{display:block!important}.card{padding:0}
+  section{padding-block:28px 0;break-inside:avoid-page}
 }
 </style>
 </head>
 <body>
 
-<header class="wrap hero">
-  <div class="photo"><img src="photo.jpg" alt="Portrait of Karel Chromý" width="720" height="900"></div>
-  <div>
-    <h1><span>Karel</span><span>Chromý</span></h1>
-    <p class="role">Data architect, analytics engineer and delivery lead</p>
-    <p class="about" id="about">I turn messy business data into models people trust. Over 17 years I have moved from FMCG market research and telco analytics to enterprise data platforms, and most recently I was CTO and Head of Delivery at Joyful Craftsmen / Revolt BI.</p>
-    <div class="actions">
-      <a class="btn primary" href="#areas">See my projects</a>
-      <a class="btn" href="https://github.com/karel-chromy" target="_blank" rel="noopener">GitHub</a>
-      <button class="btn" onclick="print()">Save as PDF</button>
+<header class="hero">
+  <div class="wrap">
+    <div class="portrait"><img src="photo.jpg" alt="Portrait of Karel Chromý" width="720" height="900"></div>
+    <div>
+      <h1>Karel Chromý</h1>
+      <p class="role">Data architect, analytics engineer and delivery lead</p>
+      <p class="about">I turn messy business data into models people trust. I started in FMCG market research, spent years in telco analytics and then built enterprise data platforms for pharma, e-commerce and retail clients. Most recently I was CTO and Head of Delivery at Joyful Craftsmen / Revolt BI.</p>
+      <div class="contact">
+        <a class="pri" href="mailto:karel@revolt.bi">karel@revolt.bi</a>
+        <a href="tel:+420777982679">+420 777 98 26 79</a>
+        <button type="button" onclick="print()">Save as PDF</button>
+      </div>
+      <div class="facts" id="facts"></div>
     </div>
   </div>
 </header>
 
-<section class="wrap career" aria-labelledby="h-career">
-  <h2 id="h-career">17 years, hour by hour</h2>
-  <p class="intro">Every bar is one year of my work, split by industry. Hover to see the mix, click a colour to open that area's projects.</p>
-  <div class="strip"><div id="chart"></div><div class="legend" id="legend"></div><div class="tip" id="tip" role="status"></div></div>
-  <p class="foot">Hours for 2009–2018 are estimated from my weighted project records. From July 2018 they come from time-tracking exports (Harvest, Teamwork, Productive). Records for June to September 2023 are missing, and 2026 runs to November.</p>
-</section>
-
-<section class="wrap areas" id="areas" aria-labelledby="h-areas">
-  <h2 id="h-areas">Projects by area</h2>
-  <p class="intro">Open an area to see every project I worked on in it, then open a project for my role and what I built.</p>
-  <div id="arealist"></div>
-</section>
-
-<section class="wrap bottom" aria-label="Skills and education">
-  <div>
-    <h2>Skills</h2>
-    <p class="intro">My own rating, out of ten.</p>
-    <div class="sk" id="skills"></div>
+<section class="wrap" id="career" aria-labelledby="h-career">
+  <h2 id="h-career">Career at a glance</h2>
+  <p class="intro">The width of the stream shows the hours I put into each industry, year by year. Hover to see a year, click an industry to see its projects.</p>
+  <div class="card">
+    <div id="stream"><div class="tip" id="tip" role="status"></div></div>
+    <div class="legend" id="legend"></div>
+    <div class="split">
+      <h3>What the hours were spent on</h3>
+      <div class="sbar" id="sbar"></div>
+      <div class="slegend" id="slegend"></div>
+    </div>
+    <p class="note">Hours for 2009–2018 are estimated from weighted project records. From July 2018 they come from time-tracking exports (Harvest, Teamwork, Productive). There are no records for June to September 2023, and 2026 runs to November. The split by activity covers 2009–2022.</p>
   </div>
+</section>
+
+<section class="wrap" id="projects" aria-labelledby="h-projects">
+  <h2 id="h-projects">Projects</h2>
+  <p class="intro">Pick an area to see its projects on the timeline, then open a project for my role and what I built.</p>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div id="panel" role="tabpanel"><div class="empty">Pick an area above to see its projects.</div></div>
+</section>
+
+<section class="wrap" id="me" aria-labelledby="h-me">
+  <h2 id="h-me">How I work</h2>
+  <p class="intro">Two lenses on how I think and work with people: my Myers–Briggs type and my Gallup CliftonStrengths profile.</p>
+  <div class="two">
+    <div class="card mbti">
+      <h3>Myers–Briggs type</h3>
+      <div class="type">E<span>N</span>TJ</div>
+      <p class="lead">Analytical and driven. I like to organise people and work around a clear goal, and I make decisions from facts.</p>
+      <div id="mbti"></div>
+    </div>
+    <div class="card">
+      <h3>CliftonStrengths, top 10 of 34</h3>
+      <p class="intro" style="margin-bottom:14px">I lead with strategic thinking: six of my top ten themes come from that domain.</p>
+      <div class="domains" id="domains"></div>
+      <ol class="top10" id="top10"></ol>
+      <div class="rest" id="rest" aria-label="Strengths 11 to 34"></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="skills" aria-labelledby="h-skills">
+  <h2 id="h-skills">Skills today</h2>
+  <p class="intro">What I work with now, grouped by area.</p>
+  <div class="lvlkey"><span><span class="lvl"><i class="f"></i><i class="f"></i><i class="f"></i></span>Expert</span><span><span class="lvl"><i class="f"></i><i class="f"></i><i></i></span>Advanced</span><span><span class="lvl"><i class="f"></i><i></i><i></i></span>Working knowledge</span></div>
+  <div class="sgrid" id="sgrid"></div>
+</section>
+
+<section class="wrap" id="edu" aria-labelledby="h-edu">
+  <h2 id="h-edu">Education and languages</h2>
+  <p class="intro">Mathematics first, economics second.</p>
   <div class="edu">
-    <h2>Education</h2>
-    <p class="intro">Mathematics first, then economics.</p>
-    <dl>
-      <dt>Czech Technical University in Prague</dt>
-      <dd>Faculty of Nuclear Sciences and Physical Engineering, mathematical modelling and software engineering in economics, 2005–2009</dd>
-      <dt>University of South Bohemia in České Budějovice</dt>
-      <dd>Faculty of Economics, mathematical modelling in economics, 2007–2010</dd>
-      <dt>Certifications</dt>
-      <dd>Tableau, Claude (2026)</dd>
-      <dt>Languages</dt>
-      <dd>Czech (native), English (professional)</dd>
-    </dl>
+    <div class="card"><div class="yr">2005–2009</div><h3>Czech Technical University in Prague</h3><p>Faculty of Nuclear Sciences and Physical Engineering. Mathematical modelling and software engineering in economics.</p></div>
+    <div class="card"><div class="yr">2007–2010</div><h3>University of South Bohemia</h3><p>Faculty of Economics, České Budějovice. Mathematical modelling in economics.</p></div>
+    <div class="card"><div class="yr">Languages and certificates</div><h3>Czech, English</h3><p>Czech native, English professional. Certified in Tableau and Claude.</p></div>
   </div>
 </section>
 
-<footer class="wrap">Karel Chromý. Built from my own time-tracking data, last updated December 2026.</footer>
+<footer>
+  <div class="wrap"><b>Karel Chromý</b><span><a href="mailto:karel@revolt.bi">karel@revolt.bi</a> &nbsp; <a href="tel:+420777982679">+420 777 98 26 79</a></span><span>Updated December 2026</span></div>
+</footer>
 
 <script>
 const AREAS=[
- {id:"pharma",name:"Pharma and healthcare",sub:"Enterprise data platforms, data modelling, dbt"},
+ {id:"pharma",name:"Pharma and healthcare",sub:"Enterprise data platforms, data modelling and dbt"},
  {id:"ecom",name:"E-commerce and retail",sub:"BI pipelines, warehouse and call center reporting, migrations"},
  {id:"fmcg",name:"FMCG and market research",sub:"Retail monitoring, pricing and out-of-stock analyses"},
- {id:"telco",name:"Telecommunications",sub:"KPIs, transformation programmes, analytics for every department"},
+ {id:"telco",name:"Telecommunications",sub:"KPIs, transformation and analytics across departments"},
  {id:"lead",name:"Leadership and delivery",sub:"Team leadership, delivery management, CTO"},
- {id:"tech",name:"Technology and services",sub:"Data warehouses, proofs of concept, architecture advice"},
+ {id:"tech",name:"Technology and services",sub:"Data warehouses, proofs of concept, architecture"},
  {id:"public",name:"Public sector",sub:"Pro bono analytics"}
 ];
-const EMP=[[2009,2015,"PPM Factum"],[2015,2018.5,"O2 Czech Republic"],[2018.5,2023.75,"Revolt BI"],[2023.75,2027,"Joyful Craftsmen"]];
 const HRS={"2009":{"fmcg":1068},"2010":{"fmcg":1762},"2011":{"fmcg":2240},"2012":{"fmcg":2600},"2013":{"fmcg":2391},"2014":{"fmcg":2089},"2015":{"telco":2044},"2016":{"telco":1885},"2017":{"telco":2082},"2018":{"ecom":907,"lead":256,"tech":4,"telco":973},"2019":{"ecom":1502,"lead":720,"pharma":532,"public":60,"tech":3},"2020":{"ecom":121,"lead":369,"pharma":1480,"tech":8},"2021":{"ecom":30,"lead":415,"pharma":2744,"tech":26},"2022":{"ecom":21,"lead":683,"pharma":2614},"2023":{"pharma":1240,"ecom":42,"lead":624},"2024":{"pharma":2531,"lead":580,"tech":125,"ecom":64},"2025":{"pharma":2384,"lead":540,"tech":292,"ecom":173},"2026":{"pharma":98,"lead":2027,"tech":75,"ecom":97,"telco":18}};
+const EMP=[[2009,2014.95,"PPM Factum"],[2015,2018.45,"O2 Czech Republic"],[2018.5,2023.7,"Revolt BI"],[2023.75,2026.9,"Joyful Craftsmen"]];
+const ACT=[["Project management and meetings",12061,"#16224a"],["Reporting and warehousing",8868,"#3d5bc9"],["Data access and analysis",6295,"#7f95e0"],["Education",3774,"#c9a24a"],["Other",2387,"#b9c0cf"],["Documentation",1113,"#dfe3ea"]];
 
 const PPM="Client service analyst and project manager at PPM Factum";
 const O2="Business analyst at O2 Czech Republic";
@@ -284,79 +362,119 @@ const P=[
 {a:"public",c:"Hlídač státu",t:"Pro bono insolvency analysis",y:[2019,2019],h:60,r:"BI developer and project manager",k:["SQL","Tableau"],d:"Pro bono analysis of insolvency data for the Czech public-spending watchdog.",p:[]}
 ];
 
+
+
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const fmtH=h=>h==null?"":(h>=1000?(h/1000).toFixed(1).replace(".0","")+"k":h)+" h";
-const yrs=y=>y[0]===y[1]?y[0]:y[0]+"–"+y[1];
 const col=a=>`var(--${a})`;
-
-/* about stats */
-const total=Object.values(HRS).reduce((s,d)=>s+Object.values(d).reduce((a,b)=>a+b,0),0);
-const clients=new Set(P.flatMap(p=>p.c.split(/,| and |\//).map(s=>s.trim()).filter(Boolean))).size;
-document.getElementById("about").insertAdjacentText("beforeend",` That adds up to ${P.length} projects and roughly ${Math.round(total/1000)},000 hours of work.`);
-
-/* areas */
-const areaHours={};Object.values(HRS).forEach(d=>Object.entries(d).forEach(([a,v])=>areaHours[a]=(areaHours[a]||0)+v));
-const maxA=Math.max(...Object.values(areaHours));
-const L=document.getElementById("arealist");
-L.innerHTML=AREAS.map(A=>{
-  const ps=P.filter(p=>p.a===A.id).sort((x,y)=>y.y[1]-x.y[1]||(y.h||0)-(x.h||0));
-  const y0=Math.min(...ps.map(p=>p.y[0])),y1=Math.max(...ps.map(p=>p.y[1]));
-  return `<div class="area" id="area-${A.id}">
-  <button aria-expanded="false" aria-controls="pl-${A.id}">
-    <span class="sw" style="background:${col(A.id)}"></span>
-    <span class="aname">${A.name}<small>${A.sub}</small></span>
-    <span class="acol"><strong>${y0===y1?y0:y0+"–"+y1}</strong>years</span>
-    <span class="acol"><strong>${ps.length}</strong>${ps.length>1?"projects":"project"}</span>
-    <span class="acol"><strong>${Math.round(areaHours[A.id]).toLocaleString("en")} h</strong><span class="hbar"><i style="width:${areaHours[A.id]/maxA*100}%;background:${col(A.id)}"></i></span></span>
-    <span class="plus" aria-hidden="true">+</span>
-  </button>
-  <div class="plist" id="pl-${A.id}">${ps.map(p=>`<div class="proj">
-    <button aria-expanded="false"><span class="pt">${esc(p.t)}<span class="pc">${esc(p.c)}<span class="m">, ${yrs(p.y)}</span></span></span>
-    <span class="py">${yrs(p.y)}</span><span class="ph">${fmtH(p.h)}</span><span class="chev" aria-hidden="true">▸</span></button>
-    <div class="pd"><p class="r">Role: <b>${esc(p.r)}</b></p><p>${esc(p.d)}</p>${p.p.length?`<ul>${p.p.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}
-    <div class="tags">${p.k.map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div></div></div>`).join("")}</div></div>`;}).join("");
-function toggle(el,force){const open=force??!el.classList.contains("open");el.classList.toggle("open",open);el.querySelector(":scope>button").setAttribute("aria-expanded",open);}
-L.querySelectorAll(".area>button").forEach(b=>b.onclick=()=>toggle(b.parentElement));
-L.querySelectorAll(".proj>button").forEach(b=>b.onclick=()=>toggle(b.parentElement));
-function openArea(id){const el=document.getElementById("area-"+id);toggle(el,true);el.scrollIntoView({block:"start"});history.replaceState(null,"","#area-"+id);}
-if(location.hash.startsWith("#area-")){const id=location.hash.slice(6);if(document.getElementById("area-"+id))toggle(document.getElementById("area-"+id),true);}
-
-/* chart */
-const ORDER=["fmcg","telco","ecom","public","tech","pharma","lead"];
+const fmtH=h=>h==null?"":(h>=1000?(h/1000).toFixed(1).replace(".0","")+"k":h)+" h";
+const yrs=y=>y[0]===y[1]?String(y[0]):y[0]+"–"+y[1];
 const NAME=Object.fromEntries(AREAS.map(a=>[a.id,a.name]));
-function chart(){
-  const el=document.getElementById("chart"),W=el.clientWidth,narrow=W<620,Ht=narrow?260:330,m={t:22,r:4,b:60,l:narrow?30:40};
-  const years=Object.keys(HRS),top=3500,iw=W-m.l-m.r,ih=Ht-m.t-m.b,bw=iw/years.length,y=v=>m.t+ih-v/top*ih;
-  let s=`<svg width="${W}" height="${Ht}" role="img" aria-label="Hours worked per year by industry, 2009 to 2026">`;
-  for(let v=0;v<=top;v+=1000)s+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--rule)"/><text x="${m.l-8}" y="${y(v)+4}" text-anchor="end">${v?v/1000+"k":"0"}</text>`;
-  years.forEach((yr,i)=>{let acc=0;const x=m.l+i*bw+bw*.12,w=bw*.76;
-    ORDER.forEach(a=>{const v=HRS[yr][a];if(!v)return;const y0=y(acc+v),h=y(acc)-y0;acc+=v;
-      s+=`<rect class="s" data-a="${a}" data-y="${yr}" x="${x}" y="${y0}" width="${w}" height="${Math.max(h-1.5,1)}" rx="2" fill="${col(a)}" tabindex="-1"/>`;});
-    if(!narrow||i%2===0)s+=`<text x="${x+w/2}" y="${m.t+ih+18}" text-anchor="middle">${narrow?"’"+yr.slice(2):yr}</text>`;
-    s+=`<rect class="hit" data-y="${yr}" x="${m.l+i*bw}" y="${m.t}" width="${bw}" height="${ih}" fill="transparent"/>`;});
-  const ex=v=>m.l+(v-2009)/18*iw;
-  s+=`<g class="emp">`+EMP.map(([a,b,n])=>{const x0=ex(a)+2,x1=ex(Math.min(b,2027))-2;return `<rect x="${x0}" y="${m.t+ih+30}" width="${x1-x0}" height="22" rx="4" fill="var(--ink)"/><text x="${x0+8}" y="${m.t+ih+45}">${x1-x0>90?n:n.split(" ")[0]}</text>`}).join("")+`</g>`;
-  el.innerHTML=s+"</svg>";
-  const tip=document.getElementById("tip"),wrap=el.parentElement;
-  el.querySelectorAll("rect.hit").forEach(r=>{
-    const yr=r.dataset.y,d=HRS[yr],tot=Object.values(d).reduce((a,b)=>a+b,0);
-    r.addEventListener("mousemove",e=>{const b=wrap.getBoundingClientRect();
-      tip.innerHTML=`<b>${yr}</b>, ${tot.toLocaleString("en")} h`+ORDER.filter(a=>d[a]).reverse().map(a=>`<div><span><i style="background:${col(a)}"></i>${NAME[a]}</span><span>${d[a].toLocaleString("en")}</span></div>`).join("");
-      tip.style.opacity=1;let lx=e.clientX-b.left+16;if(lx>b.width-230)lx=e.clientX-b.left-236;tip.style.left=lx+"px";tip.style.top=Math.max(8,e.clientY-b.top-40)+"px";});
-    r.addEventListener("mouseleave",()=>tip.style.opacity=0);
-    r.style.cursor="pointer";
-    r.addEventListener("click",e=>{const els=document.elementsFromPoint(e.clientX,e.clientY).find(n=>n.classList&&n.classList.contains("s"));
-      const a=els?els.dataset.a:ORDER.filter(a=>d[a]).sort((p,q)=>d[q]-d[p])[0];openArea(a);});
-    r.addEventListener("mouseenter",()=>{});
-  });
-}
-document.getElementById("legend").innerHTML=ORDER.map(a=>`<button data-a="${a}"><i style="background:${col(a)}"></i>${NAME[a]}</button>`).join("");
-document.querySelectorAll("#legend button").forEach(b=>b.onclick=()=>openArea(b.dataset.a));
-let rt,lastW=0;new ResizeObserver(()=>{const w=document.getElementById("chart").clientWidth;if(w===lastW)return;lastW=w;clearTimeout(rt);rt=setTimeout(chart,60);}).observe(document.getElementById("chart"));
+const YEARS=Object.keys(HRS).map(Number);
+const total=Object.values(HRS).reduce((s,d)=>s+Object.values(d).reduce((a,b)=>a+b,0),0);
+const areaHours={};Object.values(HRS).forEach(d=>Object.entries(d).forEach(([a,v])=>areaHours[a]=(areaHours[a]||0)+v));
+const clientCount=new Set(P.flatMap(p=>p.c.split(/,|\band\b|\//).map(s=>s.replace(/later|others/g,"").trim()).filter(Boolean))).size;
 
-/* skills */
-const SK=[["Business analysis",10],["Data analysis",10],["Data modelling",9],["dbt",9],["Redshift",9],["Teamwork",9],["SQL",8],["Snowflake",8],["Keboola",8],["Tableau",8],["Project management",8],["Scrum",8],["PowerDesigner",8],["Databricks",7],["Feature engineering",7],["WhereScape",6],["Power BI",5],["Spotfire",4],["Qlik",3]];
-document.getElementById("skills").innerHTML=SK.map(([n,v])=>`<div class="skill"><span>${n}</span><span class="dots" role="img" aria-label="${v} out of 10">${Array.from({length:10},(_,i)=>`<i class="${i<v?"f":""}"></i>`).join("")}</span></div>`).join("");
+document.getElementById("facts").innerHTML=[["17","years in data"],[P.length,"projects"],[clientCount+"+","clients"],[Math.round(total/1000)+"k","hours of work"]].map(([b,t])=>`<div><b>${b}</b>${t}</div>`).join("");
+
+/* ---------- stream graph ---------- */
+const ORDER=["fmcg","telco","ecom","public","tech","pharma","lead"];
+function mono(pts){ // monotone-x cubic, returns "C" commands from pts[0]
+  const n=pts.length,t=new Array(n),s=[];
+  for(let i=0;i<n-1;i++)s.push((pts[i+1][1]-pts[i][1])/(pts[i+1][0]-pts[i][0]));
+  for(let i=1;i<n-1;i++){const a=s[i-1],b=s[i];t[i]=a*b<=0?0:(Math.sign(a)+Math.sign(b))*Math.min(Math.abs(a),Math.abs(b),.25*Math.abs(a+b));}
+  t[0]=s[0]*.5;t[n-1]=s[n-2]*.5;
+  let d="";for(let i=0;i<n-1;i++){const [x0,y0]=pts[i],[x1,y1]=pts[i+1],dx=(x1-x0)/3;d+=`C${x0+dx},${y0+dx*t[i]} ${x1-dx},${y1-dx*t[i+1]} ${x1},${y1}`;}
+  return d;
+}
+let selArea=null;
+function stream(){
+  const el=document.getElementById("stream"),W=el.clientWidth,narrow=W<640,H=narrow?260:360,m={l:6,r:6,t:10},axisY=H+14,empY=H+44;
+  const maxT=Math.max(...YEARS.map(y=>Object.values(HRS[y]).reduce((a,b)=>a+b,0)));
+  const k=(H-m.t)/maxT/1.04,cy=m.t+(H-m.t)/2,x=i=>m.l+i*(W-m.l-m.r)/(YEARS.length-1);
+  const base=YEARS.map(y=>-Object.values(HRS[y]).reduce((a,b)=>a+b,0)/2);
+  let acc=base.slice(),paths="",labels="";
+  ORDER.forEach(a=>{
+    const lo=YEARS.map((y,i)=>[x(i),cy+acc[i]*k]);
+    acc=acc.map((v,i)=>v+(HRS[YEARS[i]][a]||0));
+    const hi=YEARS.map((y,i)=>[x(i),cy+acc[i]*k]);
+    const rev=lo.slice().reverse();
+    paths+=`<path class="layer" data-a="${a}" fill="${col(a)}" d="M${hi[0][0]},${hi[0][1]}${mono(hi)}L${rev[0][0]},${rev[0][1]}${mono(rev)}Z"/>`;
+    let bi=0,bv=0;YEARS.forEach((y,i)=>{const v=HRS[y][a]||0;if(v>bv&&i>0&&i<YEARS.length-1){bv=v;bi=i}});
+    const th=bv*k;if(th>22&&!narrow){const yy=(lo[bi][1]+hi[bi][1])/2+4;labels+=`<text class="lab" x="${x(bi)}" y="${yy}" text-anchor="middle">${NAME[a].split(" and ")[0]}</text>`;}
+  });
+  let ax="";YEARS.forEach((y,i)=>{if(narrow&&i%3)return;ax+=`<text x="${x(i)}" y="${axisY}" text-anchor="${i===0?"start":i===YEARS.length-1?"end":"middle"}">${y}</text>`;});
+  const xe=v=>m.l+(v-2009)/(2026-2009)*(W-m.l-m.r);
+  const emp=EMP.map(([a,b,n])=>`<line x1="${xe(a)}" x2="${xe(Math.min(b,2026))}" y1="${empY}" y2="${empY}" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/><text x="${xe(a)}" y="${empY+20}">${narrow?n.split(" ")[0]:n}</text>`).join("");
+  el.querySelector("svg")?.remove();
+  el.insertAdjacentHTML("afterbegin",`<svg height="${empY+30}" role="img" aria-label="Hours per year by industry, 2009 to 2026"><g>${paths}</g>${labels}<line id="guide" y1="${m.t}" y2="${H}" stroke="var(--ink)" stroke-width="1" stroke-dasharray="3 3" opacity="0"/>${ax}<g class="emp">${emp}</g><rect id="hit" x="0" y="0" width="${W}" height="${H}" fill="transparent"/></svg>`);
+  const svg=el.querySelector("svg"),tip=document.getElementById("tip"),guide=svg.querySelector("#guide"),hit=svg.querySelector("#hit");
+  const near=e=>{const r=svg.getBoundingClientRect();const i=Math.round((e.clientX-r.left-m.l)/((W-m.l-m.r)/(YEARS.length-1)));return Math.max(0,Math.min(YEARS.length-1,i));};
+  hit.addEventListener("mousemove",e=>{
+    const i=near(e),y=YEARS[i],d=HRS[y],t=Object.values(d).reduce((a,b)=>a+b,0),r=el.getBoundingClientRect();
+    guide.setAttribute("x1",x(i));guide.setAttribute("x2",x(i));guide.setAttribute("opacity",.6);
+    const under=document.elementsFromPoint(e.clientX,e.clientY).find(n=>n.classList?.contains("layer"));
+    el.classList.toggle("hl",!!under);svg.querySelectorAll(".layer").forEach(p=>p.classList.toggle("on",under&&p.dataset.a===under.dataset.a));
+    tip.innerHTML=`<b>${y}</b> &nbsp;${t.toLocaleString("en")} h`+ORDER.filter(a=>d[a]).reverse().map(a=>`<div class="row"><span><i style="background:${col(a)}"></i>${NAME[a]}</span><span>${d[a].toLocaleString("en")}</span></div>`).join("");
+    tip.style.opacity=1;let lx=x(i)+16;if(lx>W-240)lx=x(i)-250;tip.style.left=lx+"px";tip.style.top=Math.max(0,e.clientY-r.top-60)+"px";
+    hit.style.cursor=under?"pointer":"default";});
+  hit.addEventListener("mouseleave",()=>{tip.style.opacity=0;guide.setAttribute("opacity",0);el.classList.remove("hl");});
+  hit.addEventListener("click",e=>{const under=document.elementsFromPoint(e.clientX,e.clientY).find(n=>n.classList?.contains("layer"));if(under)select(under.dataset.a,true);});
+}
+document.getElementById("legend").innerHTML=ORDER.slice().reverse().map(a=>`<button data-a="${a}"><i style="background:${col(a)}"></i>${NAME[a]}</button>`).join("");
+document.querySelectorAll("#legend button").forEach(b=>b.onclick=()=>select(b.dataset.a,true));
+let lastW=0,rt;new ResizeObserver(()=>{const w=document.getElementById("stream").clientWidth;if(w===lastW)return;lastW=w;clearTimeout(rt);rt=setTimeout(stream,50);}).observe(document.getElementById("stream"));
+
+/* activity split */
+const actT=ACT.reduce((s,a)=>s+a[1],0);
+document.getElementById("sbar").innerHTML=ACT.map(([n,v,c])=>`<span title="${n}" style="width:${v/actT*100}%;background:${c}"></span>`).join("");
+document.getElementById("slegend").innerHTML=ACT.map(([n,v,c])=>`<div><b>${Math.round(v/actT*100)} %</b><i style="background:${c}"></i>${n}</div>`).join("");
+
+/* ---------- projects ---------- */
+const T0=2009,T1=2027;
+document.getElementById("tabs").innerHTML=AREAS.map(A=>`<button class="tab" role="tab" aria-selected="false" data-a="${A.id}"><i style="background:${col(A.id)}"></i>${A.name}<small>${P.filter(p=>p.a===A.id).length}</small></button>`).join("");
+document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>select(b.dataset.a,false));
+function select(a,scroll){
+  selArea=a;
+  document.querySelectorAll(".tab").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.a===a)));
+  const A=AREAS.find(x=>x.id===a),ps=P.filter(p=>p.a===a).sort((x,y)=>y.y[1]-x.y[1]||y.y[0]-x.y[0]||(y.h||0)-(x.h||0));
+  const grid=[2009,2011,2013,2015,2017,2019,2021,2023,2025,2027].map(y=>`<i style="left:${(y-T0)/(T1-T0)*100}%"></i>`).join("");
+  const ticks=[2009,2011,2013,2015,2017,2019,2021,2023,2025].map(y=>`<span style="left:${(y+.5-T0)/(T1-T0)*100}%">${y}</span>`).join("");
+  document.getElementById("panel").innerHTML=`<div class="card"><div class="phead"><div><h3>${A.name}</h3><p>${A.sub}</p></div><div class="tot">${Math.round(areaHours[a]).toLocaleString("en")} h<small>${ps.length} projects</small></div></div>
+  <div class="gantt"><div class="gaxis"><span>Project</span><div class="ticks">${ticks}</div><span style="text-align:right">Hours</span></div>
+  ${ps.map(p=>`<div class="grow"><button aria-expanded="false"><span><span class="gt">${esc(p.t)}</span><span class="gc">${esc(p.c)}, ${yrs(p.y)}</span></span>
+    <span class="track">${grid}<b style="left:${(p.y[0]-T0)/(T1-T0)*100}%;width:${(p.y[1]+1-p.y[0])/(T1-T0)*100}%;background:${col(a)}"></b></span><span class="gh">${fmtH(p.h)}</span></button>
+    <div class="gd"><p class="r">Role: <b>${esc(p.r)}</b></p><p>${esc(p.d)}</p>${p.p.length?`<ul>${p.p.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}<div class="tags">${p.k.map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div></div></div>`).join("")}</div></div>`;
+  document.querySelectorAll(".grow>button").forEach(b=>b.onclick=()=>{const r=b.parentElement,o=!r.classList.contains("open");r.classList.toggle("open",o);b.setAttribute("aria-expanded",o);});
+  history.replaceState(null,"","#"+a);
+  if(scroll)document.getElementById("projects").scrollIntoView();
+}
+const h=location.hash.slice(1);if(AREAS.some(a=>a.id===h))select(h,false);
+
+/* ---------- MBTI ---------- */
+const MB=[["E","Extraversion",54,"I","Introversion","Where I get energy: from working with people, though close to the middle."],
+["N","Intuition",51,"S","Sensing","How I take in information: a balance of concrete facts and the bigger picture."],
+["T","Thinking",73,"F","Feeling","How I decide: from data, facts and logic first."],
+["J","Judging",81,"P","Perceiving","How I organise life: plans, structure and finishing what I start."]];
+document.getElementById("mbti").innerHTML=MB.map(([a,an,v,b,bn,d])=>`<div class="dim"><div class="t"><b>${an} ${v} %</b><span class="lo">${bn} ${100-v} %</span></div>
+<div class="dbar" role="img" aria-label="${an} ${v} percent, ${bn} ${100-v} percent"><span style="width:${v}%;background:var(--navy-2)"></span><span style="width:${100-v}%;background:#c4cbe0"></span></div><p>${d}</p></div>`).join("");
+
+/* ---------- Gallup ---------- */
+const DOM={exec:"Executing",infl:"Influencing",rel:"Relationship building",strat:"Strategic thinking"};
+const G=[["Restorative","exec","I find what is broken and fix it. Untangling problems energises me."],["Intellection","strat","I think deeply and value time to reflect and to discuss ideas."],["Input","strat","I collect information and ideas and keep them for later."],["Responsibility","exec","I own what I commit to and see it through."],["Context","strat","I understand the present by looking at how things came to be."],["Analytical","strat","I look for causes and evidence and weigh every factor."],["Ideation","strat","I enjoy ideas and finding links between unrelated things."],["Developer","rel","I see potential in people and enjoy helping them grow."],["Connectedness","rel","I see how things link together and look for the meaning behind events."],["Learner","strat","I love learning, and the process matters to me more than the result."],
+["Individualization","rel"],["Arranger","exec"],["Harmony","rel"],["Futuristic","strat"],["Relator","rel"],["Achiever","exec"],["Belief","exec"],["Discipline","exec"],["Includer","rel"],["Focus","exec"],["Empathy","rel"],["Positivity","rel"],["Deliberative","exec"],["Consistency","exec"],["Self-Assurance","infl"],["Maximizer","infl"],["Adaptability","rel"],["Strategic","strat"],["Communication","infl"],["Command","infl"],["Competition","infl"],["Activator","infl"],["Significance","infl"],["Woo","infl"]];
+const TOP10=G.slice(0,10),cnt={};TOP10.forEach(g=>cnt[g[1]]=(cnt[g[1]]||0)+1);
+document.getElementById("domains").innerHTML=["strat","exec","rel","infl"].map(d=>`<span><i style="background:var(--${d})"></i>${DOM[d]} ${cnt[d]||0}</span>`).join("");
+document.getElementById("top10").innerHTML=TOP10.map((g,i)=>`<li><span class="n">${i+1}</span><span><b>${g[0]}<i style="background:var(--${g[1]})" title="${DOM[g[1]]}"></i></b></span><span class="d">${g[2]}</span></li>`).join("");
+document.getElementById("rest").innerHTML=G.slice(10).map((g,i)=>`<span title="${DOM[g[1]]}"><em>${i+11}</em>${g[0]}</span>`).join("");
+
+/* ---------- skills ---------- */
+const SK=[
+ ["Data architecture and engineering",[["Data modelling",3],["Data platform architecture",3],["dbt",3],["SQL",3],["Snowflake",2],["Databricks",2],["SQLMesh",2],["Keboola",2],["Airflow",1],["AWS and Google Cloud data services",1]]],
+ ["Analytics and BI",[["Business analysis",3],["Data analysis",3],["Data quality and testing",2],["Tableau",2],["Power BI",1]]],
+ ["Leadership and delivery",[["Delivery management",3],["Team leadership and coaching",3],["Stakeholder management",3],["Pre-sales and solution design",2],["Agile project management",2]]],
+ ["AI in data work",[["AI-assisted engineering with LLMs",2],["Claude and agentic workflows",2],["AI use case discovery",2]]]
+];
+document.getElementById("sgrid").innerHTML=SK.map(([g,items])=>`<div class="card sgroup"><h3>${g}</h3><ul>${items.map(([n,l])=>`<li><span>${n}</span><span class="lvl" role="img" aria-label="${["","Working knowledge","Advanced","Expert"][l]}">${[1,2,3].map(i=>`<i class="${i<=l?"f":""}"></i>`).join("")}</span></li>`).join("")}</ul></div>`).join("");
 </script>
 </body>
 </html>
