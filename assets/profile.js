@@ -203,3 +203,32 @@ const P=[
 
 window.PROFILE.projects = P;
 })();
+
+/* ---------- career data page (shares only, no hours shown) ---------- */
+window.PROFILE.career = {
+  /* tracked effort per year by industry (relative weights; 2009–2018 estimated from weighted records) */
+  byYear: {"2009":{"fmcg":1068},"2010":{"fmcg":1762},"2011":{"fmcg":2240},"2012":{"fmcg":2600},"2013":{"fmcg":2391},"2014":{"fmcg":2089},"2015":{"telco":2044},"2016":{"telco":1885},"2017":{"telco":2082},"2018":{"ecom":907,"lead":256,"tech":4,"telco":973},"2019":{"ecom":1502,"lead":720,"pharma":532,"public":60,"tech":3},"2020":{"ecom":121,"lead":369,"pharma":1480,"tech":8},"2021":{"ecom":30,"lead":415,"pharma":2744,"tech":26},"2022":{"ecom":21,"lead":683,"pharma":2614},"2023":{"pharma":1240,"ecom":42,"lead":624},"2024":{"pharma":2531,"lead":580,"tech":125,"ecom":64},"2025":{"pharma":2384,"lead":540,"tech":292,"ecom":173},"2026":{"pharma":98,"lead":2027,"tech":75,"ecom":97,"telco":18}},
+  /* share of effort by activity: whole career vs. 2026 */
+  roleShift: [
+    ["Leadership, delivery management and meetings", 14646, 1793],
+    ["Hands-on engineering, architecture and analysis", 21431, 285],
+    ["People development and education", 4230, 145],
+    ["Sales and pre-sales", 344, 70],
+    ["Other, including R&D", 3542, 23]
+  ],
+  /* technologies over time; ranges derived from the project list */
+  tech: [
+    ["Excel and VBA", ["Excel","VBA","Excel / VBA"]],
+    ["SQL", ["SQL"]],
+    ["Tableau", ["Tableau"]],
+    ["Keboola", ["Keboola"]],
+    ["GoodData", ["GoodData"]],
+    ["Snowflake", ["Snowflake"]],
+    ["AWS", ["AWS S3","AWS Glue","DynamoDB"]],
+    ["WhereScape", ["WhereScape"]],
+    ["dbt", ["dbt"]],
+    ["Airflow", ["Airflow"]],
+    ["AI-assisted engineering", ["AI"]]
+  ]
+};
+window.PROFILE.projects.push({a:"lead",c:"Revolt BI / Joyful Craftsmen",t:"AI in data delivery",y:[2025,2026],h:null,r:"R&D lead",k:["AI","Claude","Agentic workflows"],d:"Internal R&D on AI-assisted engineering and agentic workflows, and AI use-case discovery with clients.",p:[]});
