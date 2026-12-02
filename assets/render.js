@@ -54,4 +54,5 @@
   }
   set("hist-tech", D.historicalTech.map(esc).join(" / "));
   set("updated", esc(D.updated));
+  set("proj-count", String(D.projects.length));
 })();

@@ -97,7 +97,18 @@ h3{font:500 clamp(22px,1.9vw,26px)/1.2 var(--head);letter-spacing:-.02em;margin:
 .job.past{padding-block:var(--s3)}
 .job.past h3{font-size:20px}
 .job.past .scope{font-size:16px;color:var(--text-2);margin-top:6px}
-.more{margin-top:var(--s4)}
+.more-cta{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);align-items:center;margin-top:0;padding:var(--s5) 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--text);transition:background .2s}
+.more-cta .meta{grid-column:1 / span 4;align-self:start;padding-top:10px}
+.more-cta .mc-body{grid-column:5 / span 5}
+.more-cta .mc-title{display:block;font:500 clamp(26px,2.6vw,36px)/1.15 var(--head);letter-spacing:-.03em;transition:color .2s}
+.more-cta .mc-text{display:block;color:var(--text-2);font-size:16px;line-height:1.55;margin-top:10px;max-width:46ch}
+.more-cta .mc-btn{grid-column:10 / span 3;justify-self:end;font:500 15px/1 var(--body);padding:15px 22px;border:1px solid var(--text);border-radius:var(--r);transition:background .2s,color .2s}
+.more-cta:hover{color:var(--text)}
+.more-cta:hover .mc-title{color:var(--accent)}
+.more-cta:hover .mc-btn{background:var(--text);color:var(--bg)}
+@media (max-width:1100px){.more-cta .meta{grid-column:1 / -1;padding:0 0 var(--s2)}.more-cta .mc-body{grid-column:1 / span 8}.more-cta .mc-btn{grid-column:9 / span 4}}
+@media (max-width:700px){.more-cta .mc-body,.more-cta .mc-btn{grid-column:1 / -1}.more-cta .mc-btn{justify-self:start;margin-top:var(--s3)}}
+@media print{.more-cta{display:none}}
 
 /* impact */
 .case .lead{grid-column:1 / span 4;padding-right:var(--s3)}
@@ -238,7 +249,7 @@ details.prj .pd .tech{font:400 12.5px/1.6 var(--mono);color:var(--muted);letter-
   @page{size:A4;margin:16mm 16mm 18mm}
   :root{--bg:#fff;--bg-2:#fff;--text:#111;--text-2:#333;--muted:#666;--line:#d4d4d8;--pad:0px}
   html,body{background:#fff;color:#111;font-size:10.5pt}
-  .top,.portrait,.actions,.nav,.skip,.more,.connect .actions,footer.foot,.hero-meta{display:none!important}
+  .top,.portrait,.actions,.nav,.skip,.connect .actions,footer.foot,.hero-meta{display:none!important}
   .hero{min-height:0;border:0}
   .hero-copy{padding:0 0 10mm;grid-column:1 / -1;animation:none}
   h1{font-size:30pt}
